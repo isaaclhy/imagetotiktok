@@ -75,8 +75,8 @@ export function GrainCardPreview({
       const markFontFamily = concreteFontFamily(IMAGE_TEMPLATE31_MARK_FONT_STACK);
       const labelFontFamily = '"TikTok Sans", system-ui, sans-serif';
       try {
-        await document.fonts.load(`400 72px ${fontFamily}`);
-        await document.fonts.load(`400 48px ${fontFamily}`);
+        await document.fonts.load(`700 72px ${fontFamily}`);
+        await document.fonts.load(`600 48px ${fontFamily}`);
         await document.fonts.load(`500 32px ${markFontFamily}`);
         await document.fonts.load('700 36px "TikTok Sans"');
       } catch {
