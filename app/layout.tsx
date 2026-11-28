@@ -31,7 +31,17 @@ const libreBaskerville = localFont({
   src: [
     {
       path: "./fonts/libre-baskerville/libre-baskerville-latin.woff2",
-      weight: "400 700",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/libre-baskerville/libre-baskerville-latin-600.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "./fonts/libre-baskerville/libre-baskerville-latin-700.woff2",
+      weight: "700",
       style: "normal",
     },
     {

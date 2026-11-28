@@ -111,6 +111,22 @@ body {
 }
 
 @font-face {
+  font-family: "Libre Baskerville";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/libre-baskerville/LibreBaskerville-600.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/libre-baskerville/LibreBaskerville-700.ttf") format("truetype");
+}
+
+@font-face {
   font-family: "Playfair Display";
   font-style: normal;
   font-weight: 400 900;

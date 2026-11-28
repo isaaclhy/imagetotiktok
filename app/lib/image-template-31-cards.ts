@@ -1,11 +1,10 @@
 import { splitCopycatQuestionAndOptions } from '@/app/lib/copycat/flamingo-cards';
 import {
-  IMAGE_TEMPLATE2_Q5_PROMO_LABEL_SIZE_RATIO,
   imageTemplate2Q5PromoTextCeiling,
   paintImageTemplate2Q5Promo,
 } from '@/app/lib/image-template-2-cover';
 
-/** Grainy rounded cards — one solid color, serif question, italic options. */
+/** Grainy rounded cards — one solid color, bold serif question, semibold options. */
 export const IMAGE_TEMPLATE31_FRAME_BG = '#000000';
 export const IMAGE_TEMPLATE31_GRAIN_SRC = '/image-templates/template-31-grain.png';
 
@@ -45,15 +44,21 @@ export const IMAGE_TEMPLATE31_CENTER_RATIO = 0.48;
 export const IMAGE_TEMPLATE31_TEXT_MAX_WIDTH_RATIO = 0.78;
 export const IMAGE_TEMPLATE31_OPTION_INSET_RATIO = 0.14;
 export const IMAGE_TEMPLATE31_MARK = 'spill it';
-export const IMAGE_TEMPLATE31_MARK_SIZE_RATIO = 0.028;
+/** A little larger than the old 0.028 mark so the wordmark reads at a glance. */
+export const IMAGE_TEMPLATE31_MARK_SIZE_RATIO = 0.034;
 export const IMAGE_TEMPLATE31_MARK_Y_RATIO = 0.9;
 /** Cover, questions, options, and the brand mark are always white. */
 export const IMAGE_TEMPLATE31_TEXT = '#FFFFFF';
+/** Bold cover and question. Semibold options stay a step lighter. */
+export const IMAGE_TEMPLATE31_TITLE_WEIGHT = 700;
+export const IMAGE_TEMPLATE31_OPTION_WEIGHT = 600;
 /**
- * Cards at or above this relative luminance are light enough that white type
- * needs a soft dark halo to stay readable.
+ * Cards at or above this relative luminance get a slightly stronger shadow.
+ * Every card still gets the soft shadow.
  */
 const IMAGE_TEMPLATE31_SHADOW_LUMINANCE = 0.42;
+/** Pull the card fill down without shifting its hue. */
+const IMAGE_TEMPLATE31_FILL_DARKEN = 0.07;
 
 const GRAIN_TILE_SCALE = 0.42;
 
@@ -84,13 +89,25 @@ export function template31NeedsTextShadow(backgroundColor: string): boolean {
   return template31Luminance(backgroundColor) >= IMAGE_TEMPLATE31_SHADOW_LUMINANCE;
 }
 
-function template31Shadow(
-  fontSize: number
-): { blur: number; offsetY: number } {
-  return {
-    blur: Math.max(5, Math.round(fontSize * 0.16)),
-    offsetY: Math.max(1, Math.round(fontSize * 0.04)),
-  };
+/** Same hue, a few percent darker, so white type sits on more contrast. */
+export function template31CardFill(backgroundColor: string): string {
+  const hex = backgroundColor.replace('#', '').trim();
+  const expanded = hex.length === 3 ? hex.replace(/./g, (channel) => channel + channel) : hex;
+  const value = Number.parseInt(expanded.slice(0, 6), 16);
+  if (!Number.isFinite(value)) return backgroundColor;
+  const scale = 1 - IMAGE_TEMPLATE31_FILL_DARKEN;
+  const channel = (shift: number) =>
+    Math.max(0, Math.min(255, Math.round(((value >> shift) & 255) * scale)))
+      .toString(16)
+      .padStart(2, '0');
+  return `#${channel(16)}${channel(8)}${channel(0)}`;
+}
+
+/** 0 2px 8px rgba(0,0,0,0.35), a bit stronger on light cards. */
+function template31Shadow(light: boolean): { blur: number; offsetY: number; color: string } {
+  return light
+    ? { blur: 10, offsetY: 2, color: 'rgba(0, 0, 0, 0.5)' }
+    : { blur: 8, offsetY: 2, color: 'rgba(0, 0, 0, 0.35)' };
 }
 
 /** Soft dark halo. Cleared after each glyph so images on the same context stay sharp. */
@@ -99,21 +116,17 @@ function fillTemplate31Text(
   text: string,
   x: number,
   y: number,
-  shadow: { blur: number; offsetY: number } | null
+  shadow: { blur: number; offsetY: number; color: string }
 ) {
-  if (shadow) {
-    ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-    ctx.shadowBlur = shadow.blur;
-    ctx.shadowOffsetX = 0;
-    ctx.shadowOffsetY = shadow.offsetY;
-  }
+  ctx.shadowColor = shadow.color;
+  ctx.shadowBlur = shadow.blur;
+  ctx.shadowOffsetX = 0;
+  ctx.shadowOffsetY = shadow.offsetY;
   ctx.fillText(text, x, y);
-  if (shadow) {
-    ctx.shadowColor = 'transparent';
-    ctx.shadowBlur = 0;
-    ctx.shadowOffsetX = 0;
-    ctx.shadowOffsetY = 0;
-  }
+  ctx.shadowColor = 'transparent';
+  ctx.shadowBlur = 0;
+  ctx.shadowOffsetX = 0;
+  ctx.shadowOffsetY = 0;
 }
 
 export function template31CardRect(frameWidth: number, frameHeight: number) {
@@ -187,13 +200,13 @@ function paintGrain(
   if (!pattern) return;
   pattern.setTransform(new DOMMatrix().scale(GRAIN_TILE_SCALE));
   ctx.save();
-  ctx.globalAlpha = 0.78;
+  ctx.globalAlpha = 0.7;
   ctx.globalCompositeOperation = 'overlay';
   ctx.fillStyle = pattern;
   ctx.fillRect(card.x, card.y, card.width, card.height);
   ctx.restore();
   ctx.save();
-  ctx.globalAlpha = 0.55;
+  ctx.globalAlpha = 0.5;
   ctx.globalCompositeOperation = 'multiply';
   ctx.fillStyle = pattern;
   ctx.fillRect(card.x, card.y, card.width, card.height);
@@ -218,7 +231,7 @@ export function paintTemplate31Slide(
 ) {
   const card = template31CardRect(frameWidth, frameHeight);
   const textColor = template31TextForBackground(options.backgroundColor);
-  const shadowOnLightCard = template31NeedsTextShadow(options.backgroundColor);
+  const textShadow = template31Shadow(template31NeedsTextShadow(options.backgroundColor));
 
   ctx.fillStyle = IMAGE_TEMPLATE31_FRAME_BG;
   ctx.fillRect(0, 0, frameWidth, frameHeight);
@@ -231,7 +244,7 @@ export function paintTemplate31Slide(
   cardCtx.save();
   traceRoundRect(cardCtx, card.x, card.y, card.width, card.height, card.radius);
   cardCtx.clip();
-  cardCtx.fillStyle = options.backgroundColor;
+  cardCtx.fillStyle = template31CardFill(options.backgroundColor);
   cardCtx.fillRect(card.x, card.y, card.width, card.height);
   if (options.grain) paintGrain(cardCtx, card, options.grain);
   cardCtx.restore();
@@ -268,10 +281,10 @@ export function paintTemplate31Slide(
     ? Math.max(minSize * 2, promoCeiling - textTop)
     : card.height * (hasOptions ? 0.58 : 0.7);
 
-  ctx.font = `400 ${fontSize}px ${options.fontFamily}`;
+  ctx.font = `${IMAGE_TEMPLATE31_TITLE_WEIGHT} ${fontSize}px ${options.fontFamily}`;
   let questionLines = wrapPreservingBreaks(ctx, question, maxWidth);
   let questionLineH = fontSize * IMAGE_TEMPLATE31_LINE_HEIGHT;
-  ctx.font = `400 ${optionSize}px ${options.fontFamily}`;
+  ctx.font = `${IMAGE_TEMPLATE31_OPTION_WEIGHT} ${optionSize}px ${options.fontFamily}`;
   let optionLines = hasOptions ? wrapPreservingBreaks(ctx, styledOptions, maxWidth) : [];
   let optionLineH = optionSize * IMAGE_TEMPLATE31_OPTION_LINE_HEIGHT;
   const optionGap = optionLines.length ? fontSize * IMAGE_TEMPLATE31_OPTION_GAP : 0;
@@ -280,10 +293,10 @@ export function paintTemplate31Slide(
   while (fontSize > minSize && blockH > maxBlockH) {
     fontSize -= 1;
     optionSize = Math.round(fontSize * optionScale);
-    ctx.font = `400 ${fontSize}px ${options.fontFamily}`;
+    ctx.font = `${IMAGE_TEMPLATE31_TITLE_WEIGHT} ${fontSize}px ${options.fontFamily}`;
     questionLines = wrapPreservingBreaks(ctx, question, maxWidth);
     questionLineH = fontSize * IMAGE_TEMPLATE31_LINE_HEIGHT;
-    ctx.font = `400 ${optionSize}px ${options.fontFamily}`;
+    ctx.font = `${IMAGE_TEMPLATE31_OPTION_WEIGHT} ${optionSize}px ${options.fontFamily}`;
     optionLines = hasOptions ? wrapPreservingBreaks(ctx, styledOptions, maxWidth) : [];
     optionLineH = optionSize * IMAGE_TEMPLATE31_OPTION_LINE_HEIGHT;
     blockH =
@@ -292,29 +305,27 @@ export function paintTemplate31Slide(
 
   ctx.fillStyle = textColor;
   ctx.textBaseline = 'middle';
-  const textShadow = shadowOnLightCard ? template31Shadow(fontSize) : null;
   let textBottom = card.y;
 
   if (hasOptions) {
     const textX = card.x + card.width * IMAGE_TEMPLATE31_OPTION_INSET_RATIO;
     ctx.textAlign = 'left';
-    ctx.font = `400 ${fontSize}px ${options.fontFamily}`;
+    ctx.font = `${IMAGE_TEMPLATE31_TITLE_WEIGHT} ${fontSize}px ${options.fontFamily}`;
     let y = card.y + card.height * IMAGE_TEMPLATE31_OPTION_TOP_RATIO + questionLineH / 2;
     for (const line of questionLines) {
       fillTemplate31Text(ctx, line, textX, y, textShadow);
       y += questionLineH;
     }
     y += optionGap - questionLineH / 2 + optionLineH / 2;
-    ctx.font = `400 ${optionSize}px ${options.fontFamily}`;
-    const optionShadow = textShadow ? template31Shadow(optionSize) : null;
+    ctx.font = `${IMAGE_TEMPLATE31_OPTION_WEIGHT} ${optionSize}px ${options.fontFamily}`;
     for (const line of optionLines) {
-      fillTemplate31Text(ctx, line, textX, y, optionShadow);
+      fillTemplate31Text(ctx, line, textX, y, textShadow);
       y += optionLineH;
     }
     textBottom = y - optionLineH / 2;
   } else {
     ctx.textAlign = 'center';
-    ctx.font = `400 ${fontSize}px ${options.fontFamily}`;
+    ctx.font = `${IMAGE_TEMPLATE31_TITLE_WEIGHT} ${fontSize}px ${options.fontFamily}`;
     const centerY = isCta
       ? (textTop + promoCeiling) / 2
       : card.y + card.height * IMAGE_TEMPLATE31_CENTER_RATIO;
@@ -331,23 +342,19 @@ export function paintTemplate31Slide(
     traceRoundRect(ctx, card.x, card.y, card.width, card.height, card.radius);
     ctx.clip();
     ctx.translate(card.x, card.y);
-    const labelSize = Math.round(card.height * IMAGE_TEMPLATE2_Q5_PROMO_LABEL_SIZE_RATIO);
-    const labelShadow = textShadow ? template31Shadow(labelSize) : null;
     const originalFillText = ctx.fillText.bind(ctx);
-    if (labelShadow) {
-      ctx.fillText = ((text: string, x: number, y: number, maxWidth?: number) => {
-        ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-        ctx.shadowBlur = labelShadow.blur;
-        ctx.shadowOffsetX = 0;
-        ctx.shadowOffsetY = labelShadow.offsetY;
-        if (maxWidth === undefined) originalFillText(text, x, y);
-        else originalFillText(text, x, y, maxWidth);
-        ctx.shadowColor = 'transparent';
-        ctx.shadowBlur = 0;
-        ctx.shadowOffsetX = 0;
-        ctx.shadowOffsetY = 0;
-      }) as CanvasRenderingContext2D['fillText'];
-    }
+    ctx.fillText = ((text: string, x: number, y: number, maxWidth?: number) => {
+      ctx.shadowColor = textShadow.color;
+      ctx.shadowBlur = textShadow.blur;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = textShadow.offsetY;
+      if (maxWidth === undefined) originalFillText(text, x, y);
+      else originalFillText(text, x, y, maxWidth);
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }) as CanvasRenderingContext2D['fillText'];
     try {
       paintImageTemplate2Q5Promo(ctx, card.width, card.height, {
         promo: options.promo ?? null,
@@ -366,17 +373,16 @@ export function paintTemplate31Slide(
   const markSize = Math.round(frameWidth * IMAGE_TEMPLATE31_MARK_SIZE_RATIO);
   ctx.font = `500 ${markSize}px ${options.markFontFamily}`;
   ctx.fillStyle = textColor;
-  ctx.globalAlpha = 0.72;
+  ctx.globalAlpha = 1;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.letterSpacing = '0.04em';
-  const markShadow = textShadow ? template31Shadow(markSize) : null;
   fillTemplate31Text(
     ctx,
     IMAGE_TEMPLATE31_MARK,
     card.x + card.width / 2,
     card.y + card.height * IMAGE_TEMPLATE31_MARK_Y_RATIO,
-    markShadow
+    textShadow
   );
   ctx.letterSpacing = '0px';
   ctx.globalAlpha = 1;

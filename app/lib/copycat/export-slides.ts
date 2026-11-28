@@ -437,8 +437,8 @@ async function paintSlide(
     const serif = concreteFontFamily(IMAGE_TEMPLATE31_FONT_STACK);
     const mark = concreteFontFamily(IMAGE_TEMPLATE31_MARK_FONT_STACK);
     try {
-      await document.fonts.load(`400 72px ${serif}`);
-      await document.fonts.load(`400 48px ${serif}`);
+      await document.fonts.load(`700 72px ${serif}`);
+      await document.fonts.load(`600 48px ${serif}`);
       await document.fonts.load(`500 32px ${mark}`);
     } catch {
       /* fonts may already be ready */
