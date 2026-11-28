@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 64,
+  "postCount": 66,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2305,6 +2305,94 @@
         },
         {
           "text": "If you could go back and relive one stage of our relationship for one whole week, which part are you choosing?"
+        }
+      ]
+    },
+    {
+      "id": "7712899735258008852",
+      "views": 113600,
+      "likes": 5502,
+      "coverText": "5 questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "What side of me scares you the most?",
+          "options": [
+            "My angry side",
+            "My overthinking side",
+            "My silent side",
+            "My emotional side"
+          ]
+        },
+        {
+          "text": "What's something about me that still surprises you?",
+          "options": [
+            "How much I care",
+            "How well I understand you",
+            "How I react to situations",
+            "How deeply I love you"
+          ]
+        },
+        {
+          "text": "What do you find most attractive about me that is not physical?",
+          "options": [
+            "My personality",
+            "My sense of humour",
+            "My confidence",
+            "The way I treat you"
+          ]
+        },
+        {
+          "text": "What's the hardest thing for you to talk about, even with me?",
+          "options": [
+            "My insecurities",
+            "My past experiences",
+            "My deepest fears",
+            "My true feelings"
+          ]
+        },
+        {
+          "text": "What do I do that you find most comforting?",
+          "options": [
+            "Listen to you",
+            "Reassure you",
+            "Hug you",
+            "Simply be there for you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7712054579805834502",
+      "views": 55000,
+      "likes": 1710,
+      "coverText": "Make him pick. Spicy edition, eyes on me",
+      "slideText": [
+        {
+          "text": "Which of my features is your weakness?",
+          "options": [
+            "My eyes",
+            "My lips",
+            "My smile",
+            "My laugh"
+          ]
+        },
+        {
+          "text": "If I whispered 'let's go home' at dinner, how fast do we leave?",
+          "options": [
+            "Before dessert",
+            "Right now",
+            "After I pay",
+            "I'm already outside"
+          ]
+        },
+        {
+          "text": "What's your move when I say 'come here'?",
+          "options": [
+            "Drop everything",
+            "Play it cool, then fail",
+            "Pull me in first",
+            "Make me wait a bit"
+          ]
         }
       ]
     }
