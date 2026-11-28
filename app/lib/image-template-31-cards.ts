@@ -1,5 +1,6 @@
 import { splitCopycatQuestionAndOptions } from '@/app/lib/copycat/flamingo-cards';
 import {
+  IMAGE_TEMPLATE2_Q5_PROMO_LABEL_SIZE_RATIO,
   imageTemplate2Q5PromoTextCeiling,
   paintImageTemplate2Q5Promo,
 } from '@/app/lib/image-template-2-cover';
@@ -8,7 +9,7 @@ import {
 export const IMAGE_TEMPLATE31_FRAME_BG = '#000000';
 export const IMAGE_TEMPLATE31_GRAIN_SRC = '/image-templates/template-31-grain.png';
 
-/** Colors sampled from the reference cards, lifted so black text stays readable. */
+/** Colors sampled from the reference cards. */
 export const IMAGE_TEMPLATE31_COLORS = [
   '#E4577C',
   '#4A62B5',
@@ -46,6 +47,13 @@ export const IMAGE_TEMPLATE31_OPTION_INSET_RATIO = 0.14;
 export const IMAGE_TEMPLATE31_MARK = 'spill it';
 export const IMAGE_TEMPLATE31_MARK_SIZE_RATIO = 0.028;
 export const IMAGE_TEMPLATE31_MARK_Y_RATIO = 0.9;
+/** Cover, questions, options, and the brand mark are always white. */
+export const IMAGE_TEMPLATE31_TEXT = '#FFFFFF';
+/**
+ * Cards at or above this relative luminance are light enough that white type
+ * needs a soft dark halo to stay readable.
+ */
+const IMAGE_TEMPLATE31_SHADOW_LUMINANCE = 0.42;
 
 const GRAIN_TILE_SCALE = 0.42;
 
@@ -56,14 +64,56 @@ export function pickTemplate31Color(exclude?: string): string {
   return choices[index] ?? IMAGE_TEMPLATE31_COLORS[0];
 }
 
-export function template31TextForBackground(backgroundColor: string): string {
-  const hex = backgroundColor.replace('#', '');
-  const value = Number.parseInt(hex, 16);
+function template31Luminance(backgroundColor: string): number {
+  const hex = backgroundColor.replace('#', '').trim();
+  const expanded = hex.length === 3 ? hex.replace(/./g, (channel) => channel + channel) : hex;
+  const value = Number.parseInt(expanded.slice(0, 6), 16);
+  if (!Number.isFinite(value)) return 0;
   const r = (value >> 16) & 255;
   const g = (value >> 8) & 255;
   const b = value & 255;
-  const luminance = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
-  return luminance < 0.42 ? '#FFFFFF' : '#1A1A1A';
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+}
+
+/** Every template 31 string is white, including on the lighter cards. */
+export function template31TextForBackground(_backgroundColor?: string): string {
+  return IMAGE_TEMPLATE31_TEXT;
+}
+
+export function template31NeedsTextShadow(backgroundColor: string): boolean {
+  return template31Luminance(backgroundColor) >= IMAGE_TEMPLATE31_SHADOW_LUMINANCE;
+}
+
+function template31Shadow(
+  fontSize: number
+): { blur: number; offsetY: number } {
+  return {
+    blur: Math.max(5, Math.round(fontSize * 0.16)),
+    offsetY: Math.max(1, Math.round(fontSize * 0.04)),
+  };
+}
+
+/** Soft dark halo. Cleared after each glyph so images on the same context stay sharp. */
+function fillTemplate31Text(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  x: number,
+  y: number,
+  shadow: { blur: number; offsetY: number } | null
+) {
+  if (shadow) {
+    ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+    ctx.shadowBlur = shadow.blur;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = shadow.offsetY;
+  }
+  ctx.fillText(text, x, y);
+  if (shadow) {
+    ctx.shadowColor = 'transparent';
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 0;
+  }
 }
 
 export function template31CardRect(frameWidth: number, frameHeight: number) {
@@ -168,6 +218,7 @@ export function paintTemplate31Slide(
 ) {
   const card = template31CardRect(frameWidth, frameHeight);
   const textColor = template31TextForBackground(options.backgroundColor);
+  const shadowOnLightCard = template31NeedsTextShadow(options.backgroundColor);
 
   ctx.fillStyle = IMAGE_TEMPLATE31_FRAME_BG;
   ctx.fillRect(0, 0, frameWidth, frameHeight);
@@ -241,6 +292,7 @@ export function paintTemplate31Slide(
 
   ctx.fillStyle = textColor;
   ctx.textBaseline = 'middle';
+  const textShadow = shadowOnLightCard ? template31Shadow(fontSize) : null;
   let textBottom = card.y;
 
   if (hasOptions) {
@@ -249,13 +301,14 @@ export function paintTemplate31Slide(
     ctx.font = `400 ${fontSize}px ${options.fontFamily}`;
     let y = card.y + card.height * IMAGE_TEMPLATE31_OPTION_TOP_RATIO + questionLineH / 2;
     for (const line of questionLines) {
-      ctx.fillText(line, textX, y);
+      fillTemplate31Text(ctx, line, textX, y, textShadow);
       y += questionLineH;
     }
     y += optionGap - questionLineH / 2 + optionLineH / 2;
     ctx.font = `400 ${optionSize}px ${options.fontFamily}`;
+    const optionShadow = textShadow ? template31Shadow(optionSize) : null;
     for (const line of optionLines) {
-      ctx.fillText(line, textX, y);
+      fillTemplate31Text(ctx, line, textX, y, optionShadow);
       y += optionLineH;
     }
     textBottom = y - optionLineH / 2;
@@ -267,7 +320,7 @@ export function paintTemplate31Slide(
       : card.y + card.height * IMAGE_TEMPLATE31_CENTER_RATIO;
     let y = centerY - blockH / 2 + questionLineH / 2;
     for (const line of questionLines) {
-      ctx.fillText(line, card.x + card.width / 2, y);
+      fillTemplate31Text(ctx, line, card.x + card.width / 2, y, textShadow);
       y += questionLineH;
     }
     textBottom = y - questionLineH / 2;
@@ -278,13 +331,34 @@ export function paintTemplate31Slide(
     traceRoundRect(ctx, card.x, card.y, card.width, card.height, card.radius);
     ctx.clip();
     ctx.translate(card.x, card.y);
-    paintImageTemplate2Q5Promo(ctx, card.width, card.height, {
-      promo: options.promo ?? null,
-      fontFamily: options.labelFontFamily ?? '"TikTok Sans", system-ui, sans-serif',
-      textColor,
-      textBottom: Math.max(0, textBottom - card.y),
-      fontWeight: 700,
-    });
+    const labelSize = Math.round(card.height * IMAGE_TEMPLATE2_Q5_PROMO_LABEL_SIZE_RATIO);
+    const labelShadow = textShadow ? template31Shadow(labelSize) : null;
+    const originalFillText = ctx.fillText.bind(ctx);
+    if (labelShadow) {
+      ctx.fillText = ((text: string, x: number, y: number, maxWidth?: number) => {
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+        ctx.shadowBlur = labelShadow.blur;
+        ctx.shadowOffsetX = 0;
+        ctx.shadowOffsetY = labelShadow.offsetY;
+        if (maxWidth === undefined) originalFillText(text, x, y);
+        else originalFillText(text, x, y, maxWidth);
+        ctx.shadowColor = 'transparent';
+        ctx.shadowBlur = 0;
+        ctx.shadowOffsetX = 0;
+        ctx.shadowOffsetY = 0;
+      }) as CanvasRenderingContext2D['fillText'];
+    }
+    try {
+      paintImageTemplate2Q5Promo(ctx, card.width, card.height, {
+        promo: options.promo ?? null,
+        fontFamily: options.labelFontFamily ?? '"TikTok Sans", system-ui, sans-serif',
+        textColor,
+        textBottom: Math.max(0, textBottom - card.y),
+        fontWeight: 700,
+      });
+    } finally {
+      ctx.fillText = originalFillText;
+    }
     ctx.restore();
     return;
   }
@@ -296,10 +370,13 @@ export function paintTemplate31Slide(
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.letterSpacing = '0.04em';
-  ctx.fillText(
+  const markShadow = textShadow ? template31Shadow(markSize) : null;
+  fillTemplate31Text(
+    ctx,
     IMAGE_TEMPLATE31_MARK,
     card.x + card.width / 2,
-    card.y + card.height * IMAGE_TEMPLATE31_MARK_Y_RATIO
+    card.y + card.height * IMAGE_TEMPLATE31_MARK_Y_RATIO,
+    markShadow
   );
   ctx.letterSpacing = '0px';
   ctx.globalAlpha = 1;
