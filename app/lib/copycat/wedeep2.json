@@ -2,10 +2,79 @@
   "handle": "wedeep2",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 5,
+  "postCount": 13,
   "creditsUsed": 7,
   "creditsRemaining": 966,
   "posts": [
+    {
+      "id": "7671307714068516098",
+      "views": 2285173,
+      "likes": 64989,
+      "coverText": "Brave questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "WHAT'S A SECRET YOU'VE NEVER TOLD ANYONE, EVEN ME?"
+        },
+        {
+          "text": "WHAT DO YOU GET FROM ME THAT YOU DON'T GET FROM OTHERS?"
+        },
+        {
+          "text": "WHEN DID YOU FIRST REALIZE YOU WANTED TO BE WITH ME?"
+        },
+        {
+          "text": "If you could describe me in one word, what would it be?"
+        },
+        {
+          "text": "NAME ONE THING I DO THAT MAKES YOU FEEL THE MOST LOVED"
+        }
+      ]
+    },
+    {
+      "id": "7693078435085815062",
+      "views": 447305,
+      "likes": 26965,
+      "coverText": "5 questions that only your boyfriend can answer",
+      "slideText": [
+        {
+          "text": "If you could keep one piece of my clothing forever, which one would you choose?"
+        },
+        {
+          "text": "What’s something I do that makes you proud to be with me?"
+        },
+        {
+          "text": "What are three things I say all the time?"
+        },
+        {
+          "text": "What’s a tiny thing I do that you find way more attractive than I realize?"
+        },
+        {
+          "text": "If someone asked why you chose me, what would you say that no one else could copy?"
+        }
+      ]
+    },
+    {
+      "id": "7687553375516265750",
+      "views": 410451,
+      "likes": 18287,
+      "coverText": "Brave questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "If someone else offered you what I never could, would you be tempted?"
+        },
+        {
+          "text": "What scares you most about how much you love me?"
+        },
+        {
+          "text": "When was the last time I disappointed you, but you stayed silent just to keep the peace?"
+        },
+        {
+          "text": "When did you realize I was different from everyone else?"
+        },
+        {
+          "text": "If you could freeze one moment of us forever, which one would it be?"
+        }
+      ]
+    },
     {
       "id": "7701022117894130966",
       "views": 351948,
@@ -26,6 +95,29 @@
         },
         {
           "text": "What’s the most romantic thing you wish would happen to us?"
+        }
+      ]
+    },
+    {
+      "id": "7690262381930253590",
+      "views": 344079,
+      "likes": 9087,
+      "coverText": "5 questions only your boyfriend can answer",
+      "slideText": [
+        {
+          "text": "What's something you were worried I'd judge you for, but I never did?"
+        },
+        {
+          "text": "What surprised you most about being with me?"
+        },
+        {
+          "text": "What's one thing you wish I'd ask you for help with?"
+        },
+        {
+          "text": "What's your favorite thing about me?"
+        },
+        {
+          "text": "When did you see a new side of me that surprised you?"
         }
       ]
     },
@@ -72,6 +164,98 @@
         },
         {
           "text": "What do you love about us that other couples don't have?"
+        }
+      ]
+    },
+    {
+      "id": "7669164843106176278",
+      "views": 224441,
+      "likes": 4442,
+      "coverText": "5 spicy questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "WHAT'S SOMETHING YOU THINK ABOUT ME BUT NEVER SAY OUT LOUD?"
+        },
+        {
+          "text": "What's the most vulnerable you've ever felt around me?"
+        },
+        {
+          "text": "WHAT'S A SMALL THING I DO THAT INSTANTLY TURNS YOU ON?"
+        },
+        {
+          "text": "What's the boldest move you wish I would make first?"
+        },
+        {
+          "text": "What’s a habit of mine you secretly find irresistible?"
+        }
+      ]
+    },
+    {
+      "id": "7711375482826149142",
+      "views": 169824,
+      "likes": 7950,
+      "coverText": "5 spicy questions to ask your partner",
+      "slideText": [
+        {
+          "text": "When did you first imagine kissing me?"
+        },
+        {
+          "text": "What part of me do you think about the most?"
+        },
+        {
+          "text": "What's something I do without realizing that drives you crazy?"
+        },
+        {
+          "text": "Do you ever get jealous when other people look at me?"
+        },
+        {
+          "text": "If we had 24 hours with no rules, what would you plan?"
+        }
+      ]
+    },
+    {
+      "id": "7698458684627619094",
+      "views": 133813,
+      "likes": 8355,
+      "coverText": "5 extra sweet questions to ask your partner",
+      "slideText": [
+        {
+          "text": "What do I do that instantly makes you want to kiss me?"
+        },
+        {
+          "text": "What's your favorite part of my face to look at?"
+        },
+        {
+          "text": "What's something sweet I do that still gives you butterflies?"
+        },
+        {
+          "text": "What's a tiny habit I have that you find adorable but I don't notice?"
+        },
+        {
+          "text": "If you had to describe our vibe to a stranger, what would you say?"
+        }
+      ]
+    },
+    {
+      "id": "7711376123136888086",
+      "views": 117052,
+      "likes": 5891,
+      "coverText": "5 funny questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "If you saw me arguing with a stranger in public, what would you assume they did?"
+        },
+        {
+          "text": "If we got stuck in an elevator for 24 hours, who would lose it first - you or me?"
+        },
+        {
+          "text": "If I went viral overnight, what do you think it would be for?"
+        },
+        {
+          "text": "If you could teleport us anywhere right now, where would you take me?"
+        },
+        {
+          "text": "If we got a pet together, who would it like more - you or me?"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "handle": "flamingo.cards_",
   "platform": "instagram",
-  "postCount": 130,
+  "postCount": 152,
   "posts": [
     {
       "id": "DfcwILmmClC",
@@ -86,6 +86,74 @@
           "options": [
             "Cute",
             "Cringe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DeMRTzmGw9w",
+      "likes": 9785,
+      "coverText": "Your girlfriend has to pick. No skipping",
+      "slideText": [
+        {
+          "text": "If you had to brag about me, what would you say first?",
+          "options": [
+            "He's loyal",
+            "He's funny",
+            "He's driven",
+            "He gives the best hugs"
+          ]
+        },
+        {
+          "text": "Which word always makes you think of me?",
+          "options": [
+            "Home",
+            "Trouble",
+            "Mine",
+            "Baby"
+          ]
+        },
+        {
+          "text": "What was your first clue that I liked you?",
+          "options": [
+            "Nervous laughing",
+            "Suspiciously long texts",
+            "Finding excuses to see you",
+            "Way too much eye contact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DeEEZFKG3fa",
+      "likes": 9547,
+      "coverText": "Make him answer these honestly",
+      "slideText": [
+        {
+          "text": "Be honest: what's the hardest part about loving me?",
+          "options": [
+            "My overthinking",
+            "My mood swings",
+            "My stubborn streak",
+            "Nothing. Loving you is easy"
+          ]
+        },
+        {
+          "text": "When do you find me the cutest?",
+          "options": [
+            "Half asleep and grumpy",
+            "Laughing at my own joke",
+            "Trying to act serious",
+            "Hangry and pouting"
+          ]
+        },
+        {
+          "text": "How would you describe me in two words?",
+          "options": [
+            "My peace",
+            "My chaos",
+            "My person",
+            "My favorite problem"
           ]
         }
       ]
@@ -224,6 +292,40 @@
       ]
     },
     {
+      "id": "DezTJY7G81P",
+      "likes": 7119,
+      "coverText": "3 crazy questions to ask your best friend 🤪",
+      "slideText": [
+        {
+          "text": "If I magically turned into a potato overnight, what would you do first?",
+          "options": [
+            "Make fries 🍟",
+            "Carry me everywhere 🥔",
+            "Give me googly eyes 👀",
+            "Post me on TikTok 📱"
+          ]
+        },
+        {
+          "text": "If aliens landed and said they could only take one of us, what would you do?",
+          "options": [
+            "Volunteer yourself 🛸",
+            "Hide behind me 😂",
+            "Negotiate a two-for-one deal 🤝",
+            "Ask if they have Wi-Fi 📶"
+          ]
+        },
+        {
+          "text": "If we got banned from Target together, what do you think we did?",
+          "options": [
+            "Rode the shopping carts 🛒",
+            "Tested every chair 🪑",
+            "Started an aisle dance battle 💃",
+            "Got lost for three hours 🧭"
+          ]
+        }
+      ]
+    },
+    {
       "id": "De-RFvuEih5",
       "likes": 6932,
       "coverText": "Sweet boyfriend or doing too much?",
@@ -247,6 +349,65 @@
           "options": [
             "Sweet",
             "Doing too much"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DgHfAyFGwhD",
+      "likes": 6680,
+      "coverText": "You vs. your girlfriend 😭",
+      "slideText": [
+        {
+          "text": "Who would accidentally reveal a surprise?",
+          "options": [
+            "Me",
+            "Her"
+          ]
+        },
+        {
+          "text": "Who would start a pointless argument because they're hungry?",
+          "options": [
+            "Me",
+            "Her"
+          ]
+        },
+        {
+          "text": "Who would say \"five more minutes\" and sleep another hour?",
+          "options": [
+            "Me",
+            "Her"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DdmZGrmjzRL",
+      "likes": 6306,
+      "coverText": "Girlfriend distraction test: pick carefully",
+      "slideText": [
+        {
+          "text": "What would throw off your focus fastest?",
+          "options": [
+            "Me holding eye contact too long",
+            "Me pulling you slightly closer",
+            "Me saying your name softly"
+          ]
+        },
+        {
+          "text": "Which kind of attention from me hits differently?",
+          "options": [
+            "Random affection",
+            "Confident teasing",
+            "Quiet \"you're mine\" energy"
+          ]
+        },
+        {
+          "text": "Which version of me would make your composure glitch first?",
+          "options": [
+            "Sweet but clingy",
+            "Playfully dangerous",
+            "Calm and fully in control"
           ]
         }
       ]
@@ -286,6 +447,40 @@
       ]
     },
     {
+      "id": "DeJqse-Gw1L",
+      "likes": 6094,
+      "coverText": "Make him pick one",
+      "slideText": [
+        {
+          "text": "What gave it away that I liked you first?",
+          "options": [
+            "Way too many texts",
+            "Calls that ran past midnight",
+            "Hugs that lasted extra long",
+            "I got weirdly nervous around you"
+          ]
+        },
+        {
+          "text": "Which version of me is hardest for you to resist?",
+          "options": [
+            "All dressed up for a night out",
+            "Stealing your hoodie",
+            "Fresh out of bed",
+            "Mid-rant about something dramatic"
+          ]
+        },
+        {
+          "text": "Which tiny moment still gives you butterflies?",
+          "options": [
+            "When I grab your hand first",
+            "A surprise hug from behind",
+            "A forehead kiss",
+            "When I laugh at your bad jokes"
+          ]
+        }
+      ]
+    },
+    {
       "id": "Dfmuh-wFOpK",
       "likes": 6074,
       "coverText": "Your sister might cry when you ask her these 🥹",
@@ -307,6 +502,108 @@
         },
         {
           "text": "What's something you've always wanted to tell me but never found the moment for?"
+        }
+      ]
+    },
+    {
+      "id": "DeO0XMeG0tr",
+      "likes": 5853,
+      "coverText": "Who fell harder? Pick honestly",
+      "slideText": [
+        {
+          "text": "Be honest: who fell first?",
+          "options": [
+            "Me, instantly",
+            "You, obviously",
+            "Same time, it was fate",
+            "Still not sure who"
+          ]
+        },
+        {
+          "text": "Was I your type from the start?",
+          "options": [
+            "Exactly my type",
+            "Grew on me slowly",
+            "Not my type at all, and yet",
+            "I didn't have a type before you"
+          ]
+        },
+        {
+          "text": "Who's more obsessed with who right now?",
+          "options": [
+            "Me, embarrassingly",
+            "You, clearly",
+            "Equally down bad",
+            "Ask the group chat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DejYFgvG0hN",
+      "likes": 5603,
+      "coverText": "Bare minimum or wife material? Boys, vote",
+      "slideText": [
+        {
+          "text": "She brings you dinner when you're stuck working late. That's...",
+          "options": [
+            "Bare minimum",
+            "Wife material",
+            "Marry her already",
+            "Depends what she brought"
+          ]
+        },
+        {
+          "text": "She remembers your mom's birthday before you do. That's...",
+          "options": [
+            "Bare minimum",
+            "Wife material",
+            "Keep her forever",
+            "Suspiciously organized"
+          ]
+        },
+        {
+          "text": "She learns your favorite game just to play it with you. That's...",
+          "options": [
+            "Bare minimum",
+            "Wife material",
+            "A rare find, lock it in",
+            "She's secretly better than you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DejFvsrmzs7",
+      "likes": 5513,
+      "coverText": "Describe your girlfriend in 3 picks",
+      "slideText": [
+        {
+          "text": "What's her signature move when she misses you?",
+          "options": [
+            "Sends ten reels in a row",
+            "Calls just to hear your voice",
+            "Gets extra clingy in person",
+            "Picks a tiny fake fight for attention"
+          ]
+        },
+        {
+          "text": "What's her first clue when she needs comfort?",
+          "options": [
+            "Goes suspiciously quiet",
+            "Says \"I'm fine\" with that face",
+            "Turns into a human koala",
+            "Starts overthinking everything"
+          ]
+        },
+        {
+          "text": "What's her overall girlfriend energy?",
+          "options": [
+            "Sweetest angel on earth",
+            "Certified yapper and comedian",
+            "50% sunshine, 50% menace",
+            "Soft only for you, tough to everyone else"
+          ]
         }
       ]
     },
@@ -506,6 +803,62 @@
       ]
     },
     {
+      "id": "DeRiS1VGxZu",
+      "likes": 3845,
+      "coverText": "Make him explain why he's dating you",
+      "slideText": [
+        {
+          "text": "What's the weirdest thing you find attractive about me?"
+        },
+        {
+          "text": "What's my favorite thing to complain about?"
+        },
+        {
+          "text": "What's the most \"that's my girl\" thing I've ever done?"
+        },
+        {
+          "text": "If a stranger asked why you're dating me, what would you say first?"
+        },
+        {
+          "text": "What's one thing I'm better at than most people?"
+        },
+        {
+          "text": "What's something I did once that you still think about?"
+        }
+      ]
+    },
+    {
+      "id": "Dee8qx9ndIY",
+      "likes": 3824,
+      "coverText": "Send this to your man to crack him",
+      "slideText": [
+        {
+          "text": "What's your favorite way to kiss me?",
+          "options": [
+            "Slow and sweet",
+            "Quick little kisses",
+            "One that lasts forever"
+          ]
+        },
+        {
+          "text": "Which version of me is hardest to resist?",
+          "options": [
+            "All dressed up",
+            "Wearing your hoodie",
+            "Fresh out of bed"
+          ]
+        },
+        {
+          "text": "Which moment gives you the most butterflies?",
+          "options": [
+            "Holding my hand",
+            "Hugging me",
+            "Kissing me"
+          ]
+        }
+      ]
+    },
+    {
       "id": "DfkxByhE5bu",
       "likes": 3749,
       "coverText": "Ask your boyfriend: how can I love you better?",
@@ -566,6 +919,99 @@
             "Take over the chores",
             "Handle the kids",
             "Tell me to rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DeJfUK6m5S0",
+      "likes": 3640,
+      "coverText": "Let her grade you: boyfriend report card",
+      "slideText": [
+        {
+          "text": "From 1 to 10, how well do I handle your mood swings?"
+        },
+        {
+          "text": "Out of 10, how good are the dates I plan, honestly?"
+        },
+        {
+          "text": "What score do my surprise gifts get, and which one carried the average?"
+        },
+        {
+          "text": "From 1 to 10, how good am I at knowing when you need a hug instead of advice?"
+        },
+        {
+          "text": "How would you rate my texting game out of 10?"
+        },
+        {
+          "text": "What's my overall boyfriend score, and what would get me to a 10?"
+        }
+      ]
+    },
+    {
+      "id": "DeycfL8G6tJ",
+      "likes": 3570,
+      "coverText": "Is this cheating or harmless? Boys, vote",
+      "slideText": [
+        {
+          "text": "How do you view her keeping a daily snap streak with a guy from college?",
+          "options": [
+            "Totally harmless",
+            "A little sketchy",
+            "Only if I know him",
+            "That's crossing a line"
+          ]
+        },
+        {
+          "text": "What's the verdict if she wears another guy's jacket when she's freezing?",
+          "options": [
+            "Just staying warm",
+            "Give him the jacket back",
+            "I'd be lowkey annoyed",
+            "Instant dealbreaker"
+          ]
+        },
+        {
+          "text": "How do you react if she vents about your arguments to a male coworker?",
+          "options": [
+            "Totally out of pocket",
+            "Depends how close they are",
+            "Keep our business private",
+            "Emotional cheating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DeWdfsAG_pz",
+      "likes": 3440,
+      "coverText": "How well do you read my silence?",
+      "slideText": [
+        {
+          "text": "When I go quiet, what's usually happening?",
+          "options": [
+            "I'm overthinking",
+            "I'm hurt but won't say it",
+            "I'm just tired",
+            "I'm quietly judging everyone"
+          ]
+        },
+        {
+          "text": "What do I hide the best?",
+          "options": [
+            "Stress",
+            "Jealousy",
+            "Disappointment",
+            "How much I care"
+          ]
+        },
+        {
+          "text": "Where do I get the most stubborn?",
+          "options": [
+            "Making plans",
+            "Saying sorry first",
+            "Picking where to eat",
+            "Holding my boundaries"
           ]
         }
       ]
@@ -635,6 +1081,34 @@
             "Mostly snacks",
             "We always get lost"
           ]
+        }
+      ]
+    },
+    {
+      "id": "DerLILIm5l8",
+      "likes": 3127,
+      "coverText": "7 ridiculous questions to crack up your bestie",
+      "slideText": [
+        {
+          "text": "If you had to give a 5-minute presentation on my worst life decisions, what is slide number one?"
+        },
+        {
+          "text": "If I suddenly became a millionaire tomorrow, what is the dumbest thing I would buy in the first hour?"
+        },
+        {
+          "text": "Which one of us would survive longer if we got lost in the woods with zero cell service?"
+        },
+        {
+          "text": "If you could ban me from complaining about one topic for a whole month, what are you picking?"
+        },
+        {
+          "text": "What is your favorite piece of friendship lore about us that still makes you laugh out loud?"
+        },
+        {
+          "text": "If I handed you my unlocked phone right now, which app are you opening first just to be nosy?"
+        },
+        {
+          "text": "What was your honest first impression of me before you realized how weird I actually am?"
         }
       ]
     },
@@ -785,6 +1259,40 @@
       ]
     },
     {
+      "id": "DejBTX9m67D",
+      "likes": 2576,
+      "coverText": "Make her pick. She can't say 'all of them'",
+      "slideText": [
+        {
+          "text": "What made you finally give me a chance?",
+          "options": [
+            "Your confidence",
+            "Your smile",
+            "You made me laugh",
+            "You wouldn't stop texting me"
+          ]
+        },
+        {
+          "text": "What do you tell your friends about me?",
+          "options": [
+            "He's so sweet to me",
+            "He's lowkey hilarious",
+            "He's mine, hands off",
+            "Nothing, they'd try to steal you"
+          ]
+        },
+        {
+          "text": "What's your secret favorite thing I do?",
+          "options": [
+            "Forehead kisses",
+            "Holding your hand everywhere",
+            "Sending you songs",
+            "Falling asleep on call"
+          ]
+        }
+      ]
+    },
+    {
       "id": "DfUvq4zG1-Z",
       "likes": 2510,
       "coverText": "Your man might cry if you ask him these 🥹",
@@ -888,6 +1396,108 @@
       ]
     },
     {
+      "id": "Deq6Z9pG_nz",
+      "likes": 2210,
+      "coverText": "Promise you won't lie: pick one for each",
+      "slideText": [
+        {
+          "text": "What is one thing you'd never admit to my face unless I asked?",
+          "options": [
+            "I get jealous pretty easily",
+            "I think about you all day",
+            "I'm lowkey obsessed with you",
+            "I'm scared of losing you"
+          ]
+        },
+        {
+          "text": "What did you honestly assume about me before we actually talked?",
+          "options": [
+            "Way out of my league",
+            "A little high maintenance",
+            "Quiet until you're comfortable",
+            "Trouble in the best way"
+          ]
+        },
+        {
+          "text": "When do you end up missing me the most during the week?",
+          "options": [
+            "Late at night in bed",
+            "When something funny happens",
+            "Right after we say goodbye",
+            "Whenever my day gets stressful"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DgL8i3akgmL",
+      "likes": 2195,
+      "coverText": "If we had the whole weekend to ourselves: 3 picks 🌶️",
+      "slideText": [
+        {
+          "text": "What's the first thing we do Saturday morning?",
+          "options": [
+            "Stay in bed till noon",
+            "Breakfast, then back to bed",
+            "Phones off, door locked",
+            "Coffee and slow kisses"
+          ]
+        },
+        {
+          "text": "What are we wearing all weekend?",
+          "options": [
+            "Matching sweats",
+            "Just your hoodie",
+            "Pajamas till Sunday",
+            "Something you picked"
+          ]
+        },
+        {
+          "text": "How does Sunday night end?",
+          "options": [
+            "Bath and a movie",
+            "Dancing in the kitchen",
+            "Takeout in bed",
+            "Planning the next one"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Deyq74lm6k7",
+      "likes": 2169,
+      "coverText": "If we got engaged tonight: 3 picks 💍",
+      "slideText": [
+        {
+          "text": "Who posts the ring photo first?",
+          "options": [
+            "Me, within a minute",
+            "You, surprisingly",
+            "Nobody, we wait a week",
+            "Our moms beat us to it"
+          ]
+        },
+        {
+          "text": "What's our first argument after the yes?",
+          "options": [
+            "The guest list",
+            "Big wedding or tiny",
+            "Who we tell first",
+            "How long we wait"
+          ]
+        },
+        {
+          "text": "How do we spend the rest of the night?",
+          "options": [
+            "Calling everyone we know",
+            "Fancy dinner, phones off",
+            "Staring at the ring",
+            "Planning the honeymoon"
+          ]
+        }
+      ]
+    },
+    {
       "id": "De5g_EhGsuF",
       "likes": 2162,
       "coverText": "If we got married: choose our everyday romance",
@@ -922,6 +1532,28 @@
       ]
     },
     {
+      "id": "DgLzlotEmg5",
+      "likes": 2080,
+      "coverText": "He might cry at question 3. Ask him anyway 🥹",
+      "slideText": [
+        {
+          "text": "What's a moment with me you replay in your head?"
+        },
+        {
+          "text": "What's something I do that makes you feel taken care of?"
+        },
+        {
+          "text": "What would you want me to know if you couldn't say it out loud?"
+        },
+        {
+          "text": "When did you know you wanted to keep me around?"
+        },
+        {
+          "text": "What's one thing you're proud of us for?"
+        }
+      ]
+    },
+    {
       "id": "De9DmHcFDHW",
       "likes": 1960,
       "coverText": "Boyfriend crimes: minor offense or straight to jail? 🚨",
@@ -951,6 +1583,68 @@
             "Court date",
             "Jail, no snacks",
             "Life sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Dd64TMYGKxe",
+      "likes": 1951,
+      "coverText": "Girlfriend, choose your weakness",
+      "slideText": [
+        {
+          "text": "Which moment would make you fold fastest?",
+          "options": [
+            "Slow dancing alone",
+            "Me pulling you into a hug",
+            "A kiss before you finish talking"
+          ]
+        },
+        {
+          "text": "What energy from me gets you every time?",
+          "options": [
+            "Soft and attentive",
+            "Playful and smug",
+            "Calm and confident"
+          ]
+        },
+        {
+          "text": "Which surprise would ruin your composure?",
+          "options": [
+            "A bold voice note",
+            "An unexpected visit",
+            "A whispered compliment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Dd-g1UUjaMH",
+      "likes": 1842,
+      "coverText": "Warning: Naughty questions ahead 'only mature boyfriend can handle'",
+      "slideText": [
+        {
+          "text": "How do you want me to be during game time?",
+          "options": [
+            "Vocal, expressive, and taking control",
+            "Obedient and submissive",
+            "Playful and making you work for it"
+          ]
+        },
+        {
+          "text": "What's your biggest fantasy involving us?",
+          "options": [
+            "A slow, intensely passionate night",
+            "Something spontaneous and risky in a new place",
+            "Trying out a specific roleplay we haven't explored yet"
+          ]
+        },
+        {
+          "text": "What is one thing I do intentionally that drives you wild?",
+          "options": [
+            "The way I dress and look when we're in public",
+            "Whispering something filthy in your ear",
+            "Taking the initiative and starting things completely out of the blue"
           ]
         }
       ]
