@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 72,
+  "postCount": 74,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2573,6 +2573,73 @@
         },
         {
           "text": "What part of my personality gets louder when I'm hungry?"
+        }
+      ]
+    },
+    {
+      "id": "7713282593025920277",
+      "views": 66300,
+      "likes": 2568,
+      "coverText": "Your girlfriend has to choose ONE (no skipping please)",
+      "slideText": [
+        {
+          "text": "Would you still like me if I went bald?",
+          "options": [
+            "Totally",
+            "Maybe less",
+            "Need hats",
+            "Nope"
+          ]
+        },
+        {
+          "text": "What's something you assumed about me before you really knew me?",
+          "options": [
+            "Too cool",
+            "Shy vibe",
+            "High maintenance",
+            "Super sweet"
+          ]
+        },
+        {
+          "text": "What was the first thing you told your friends about me?",
+          "options": [
+            "So cute",
+            "Funny energy",
+            "Great vibes",
+            "Bit mysterious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7712876834442054932",
+      "views": 59300,
+      "likes": 2601,
+      "coverText": "How bad do you have it for her?",
+      "slideText": [
+        {
+          "text": "What's your biggest weakness when it comes to me?",
+          "options": [
+            "My face",
+            "My voice",
+            "My attitude"
+          ]
+        },
+        {
+          "text": "What gets you staring for no reason?",
+          "options": [
+            "My smile",
+            "My eyes",
+            "My little habits"
+          ]
+        },
+        {
+          "text": "Which version of me gets you fastest?",
+          "options": [
+            "Dressed up",
+            "Sleepy and soft",
+            "Confident and teasing"
+          ]
         }
       ]
     }
