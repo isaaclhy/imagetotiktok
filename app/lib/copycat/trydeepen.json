@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 74,
+  "postCount": 77,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2640,6 +2640,106 @@
             "Sleepy and soft",
             "Confident and teasing"
           ]
+        }
+      ]
+    },
+    {
+      "id": "7714021981594602772",
+      "views": 97200,
+      "likes": 6406,
+      "coverText": "6 difficult but necessary questions to ask him",
+      "slideText": [
+        {
+          "text": "Is there something from your past that you're afraid might repeat in our relationship?"
+        },
+        {
+          "text": "What's one thing you wish I would do more often, even if it feels selfish to ask?"
+        },
+        {
+          "text": "What's the most misunderstood part of you that I still don't fully understand?"
+        },
+        {
+          "text": "What's a small habit of mine that bothers you more than it probably should?"
+        },
+        {
+          "text": "If you could ask me to improve one thing about myself, without judgement, what would it be?"
+        },
+        {
+          "text": "What's the hardest thing about loving me that you've never said out loud?"
+        }
+      ]
+    },
+    {
+      "id": "7713898274712931604",
+      "views": 110900,
+      "likes": 3558,
+      "coverText": "Is it okay for your girlfriend to do this?",
+      "slideText": [
+        {
+          "text": "She still sleeps in her ex's old hoodie",
+          "options": [
+            "Nothing",
+            "Micro cheating",
+            "Cheating"
+          ]
+        },
+        {
+          "text": "She dances romantically with another guy",
+          "options": [
+            "Nothing",
+            "Micro cheating",
+            "Cheating"
+          ]
+        },
+        {
+          "text": "She lets another guy hold her waist for a photo",
+          "options": [
+            "Nothing",
+            "Micro cheating",
+            "Cheating"
+          ]
+        },
+        {
+          "text": "She tells another guy she misses him",
+          "options": [
+            "Nothing",
+            "Micro cheating",
+            "Cheating"
+          ]
+        },
+        {
+          "text": "She shares relationship problems with another guy",
+          "options": [
+            "Nothing",
+            "Micro cheating",
+            "Cheating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7713644646966086932",
+      "views": 79000,
+      "likes": 3182,
+      "coverText": "Let your GF describe you 💗",
+      "slideText": [
+        {
+          "text": "Sweet or funny?"
+        },
+        {
+          "text": "Protective or chill?"
+        },
+        {
+          "text": "Romantic or playful?"
+        },
+        {
+          "text": "Softie or tough guy?"
+        },
+        {
+          "text": "Patient or impulsive?"
+        },
+        {
+          "text": "Planner or spontaneous?"
         }
       ]
     }
