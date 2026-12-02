@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 77,
+  "postCount": 80,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2740,6 +2740,129 @@
         },
         {
           "text": "Planner or spontaneous?"
+        }
+      ]
+    },
+    {
+      "id": "7714570433760087316",
+      "views": 162700,
+      "likes": 9123,
+      "coverText": "4 questions if I left",
+      "slideText": [
+        {
+          "text": "If I left you, what would you really do?",
+          "options": [
+            "Win me back",
+            "Let go",
+            "Move on",
+            "Pretend fine"
+          ]
+        },
+        {
+          "text": "If someone tried to take me from you, what would you do?",
+          "options": [
+            "Get jealous",
+            "Act chill",
+            "Trust you",
+            "Step in"
+          ]
+        },
+        {
+          "text": "If we stopped talking, how long would it take you to miss me?",
+          "options": [
+            "Right away",
+            "Few days",
+            "Later on",
+            "Never stop"
+          ]
+        },
+        {
+          "text": "If I started acting distant, what would you do first?",
+          "options": [
+            "Ask you",
+            "Give space",
+            "Get upset",
+            "Try harder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7714400913116482836",
+      "views": 100600,
+      "likes": 4489,
+      "coverText": "4 unserious questions to trigger your bf",
+      "slideText": [
+        {
+          "text": "Do you actually like me or just like having someone?",
+          "options": [
+            "I genuinely like you",
+            "I just hate being alone",
+            "A little bit of both",
+            "I'm still figuring that out"
+          ]
+        },
+        {
+          "text": "Would your friends say you upgraded or downgraded?",
+          "options": [
+            "Definitely upgraded",
+            "They'd say I got lucky",
+            "They'd question my choices",
+            "They'd say we both are lucky"
+          ]
+        },
+        {
+          "text": "Was I a choice or just convenient timing?",
+          "options": [
+            "I chose you intentionally",
+            "Right person, right time",
+            "You were just there when I needed someone",
+            "I never really thought about it"
+          ]
+        },
+        {
+          "text": "Did you choose me for my looks or my personality?",
+          "options": [
+            "Your personality, 100%",
+            "Your looks caught my attention",
+            "Both equally",
+            "Neither, it was your energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7714327515187268885",
+      "views": 194900,
+      "likes": 6326,
+      "coverText": "Boyfriend knowledge, no cheating 👀",
+      "slideText": [
+        {
+          "text": "He's had a rough day. What does he usually want first?",
+          "options": [
+            "Food",
+            "Quiet",
+            "Affection",
+            "To talk"
+          ]
+        },
+        {
+          "text": "What puts him in a better mood fastest?",
+          "options": [
+            "Seeing you",
+            "Gaming",
+            "Good food",
+            "Getting some space"
+          ]
+        },
+        {
+          "text": "What can he rarely resist?",
+          "options": [
+            "A late-night drive",
+            "His favorite meal",
+            "A random plan",
+            "Staying home"
+          ]
         }
       ]
     }
