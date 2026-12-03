@@ -150,6 +150,24 @@ const lilitaOne = localFont({
   adjustFontFallback: "Arial",
 });
 
+const gochiHand = localFont({
+  src: "../public/fonts/gochi-hand/GochiHand-Regular.ttf",
+  weight: "400",
+  style: "normal",
+  display: "swap",
+  variable: "--font-gochi-hand",
+  adjustFontFallback: "Arial",
+});
+
+const deliciousHandrawn = localFont({
+  src: "../public/fonts/delicious-handrawn/DeliciousHandrawn-Regular.ttf",
+  weight: "400",
+  style: "normal",
+  display: "swap",
+  variable: "--font-delicious-handrawn",
+  adjustFontFallback: "Arial",
+});
+
 const leagueGothic = localFont({
   src: "../public/fonts/league-gothic/LeagueGothic-variable.ttf",
   weight: "400",
@@ -181,7 +199,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} ${interExtraBold.variable} ${roboto.variable} ${plusJakarta.variable} ${openSans.variable} ${nunito.variable} ${libreBaskerville.variable} ${playfairDisplay.variable} ${ubuntu.variable} ${ubuntuBold.variable} ${lilitaOne.variable} ${leagueGothic.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} ${interExtraBold.variable} ${roboto.variable} ${plusJakarta.variable} ${openSans.variable} ${nunito.variable} ${libreBaskerville.variable} ${playfairDisplay.variable} ${ubuntu.variable} ${ubuntuBold.variable} ${lilitaOne.variable} ${leagueGothic.variable} ${gochiHand.variable} ${deliciousHandrawn.variable} antialiased`}
       >
         {children}
       </body>

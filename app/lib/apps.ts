@@ -211,6 +211,12 @@ export const IMAGE_TEMPLATES_BY_APP: Record<StudioAppId, ImageTemplateCard[]> = 
       subtitle: '',
       coverSrc: '/image-templates/template-32-cover.png',
     },
+    {
+      id: 33,
+      title: 'Pink highlight',
+      subtitle: '',
+      coverSrc: '/image-templates/template-33-cover.png',
+    },
   ],
   fab: [
     { id: 1, title: 'Heart shaped paper', subtitle: '' },

@@ -166,6 +166,22 @@ body {
   src: url("/fonts/patrick-hand/PatrickHand-400.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "Gochi Hand";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/gochi-hand/GochiHand-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Delicious Handrawn";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/delicious-handrawn/DeliciousHandrawn-Regular.ttf") format("truetype");
+}
+
 /* Video template overlay: real TikTok Sans file (900) — keep effects subtle so the face stays recognizable. */
 .video-overlay-caption {
   font-family: "TikTok Sans", ui-sans-serif, system-ui, sans-serif;
