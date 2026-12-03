@@ -133,6 +133,11 @@ import {
   paintTemplate32Slide,
 } from '@/app/lib/image-template-32-wavy-blob';
 import {
+  IMAGE_TEMPLATE33_FONT_STACK,
+  loadTemplate33Fonts,
+  paintTemplate33Slide,
+} from '@/app/lib/image-template-33-pink-highlight';
+import {
   loadTemplate24Fonts,
   paintTemplate24Slide,
   template24CanvasFontStack,
@@ -225,7 +230,8 @@ export type CopycatExportTemplateId =
   | 29
   | 30
   | 31
-  | 32;
+  | 32
+  | 33;
 
 export type CopycatExportSlide = {
   text: string;
@@ -476,6 +482,22 @@ async function paintSlide(
       promo,
       fontFamily: IMAGE_TEMPLATE32_FONT_STACK,
       labelFontFamily: '"TikTok Sans", system-ui, sans-serif',
+    });
+    return canvasBlob(canvas);
+  }
+
+  if (templateId === 33) {
+    await loadTemplate33Fonts();
+    const promo = slide.isCta ? await loadImage(IMAGE_TEMPLATE2_Q5_PROMO_SRC) : null;
+    paintTemplate33Slide(ctx, w, h, {
+      text: slide.text,
+      tabIndex,
+      slideCount,
+      isCover: slide.isCover,
+      isCta: slide.isCta,
+      promo,
+      fontFamily: IMAGE_TEMPLATE33_FONT_STACK,
+      labelFontFamily: IMAGE_TEMPLATE33_FONT_STACK,
     });
     return canvasBlob(canvas);
   }
