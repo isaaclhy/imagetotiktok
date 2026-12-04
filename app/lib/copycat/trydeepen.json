@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 80,
+  "postCount": 83,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2862,6 +2862,96 @@
             "His favorite meal",
             "A random plan",
             "Staying home"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7715296599341124870",
+      "views": 353100,
+      "likes": 15500,
+      "coverText": "Ask him before 2026 ends",
+      "slideText": [
+        {
+          "text": "What do you need more of from me next year?",
+          "options": [
+            "More patience",
+            "More affection",
+            "More honesty",
+            "More time together"
+          ]
+        },
+        {
+          "text": "What's the heaviest thing you carry that I don't see?",
+          "options": [
+            "Work pressure",
+            "Family expectations",
+            "Fear of failing you",
+            "Things from my past"
+          ]
+        },
+        {
+          "text": "What's one thing you never want us to lose?",
+          "options": [
+            "Our inside jokes",
+            "Our late-night talks",
+            "The way you look at me",
+            "How easy this feels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7715154966729608454",
+      "views": 256000,
+      "likes": 17700,
+      "coverText": "Your gf might cry if you ask her these",
+      "slideText": [
+        {
+          "text": "Am I loving you the way you want to be loved?"
+        },
+        {
+          "text": "Do you feel like you can truly be yourself with me?"
+        },
+        {
+          "text": "What's a memory of us you keep close to your heart?"
+        },
+        {
+          "text": "What's something about me that feels like home?"
+        }
+      ]
+    },
+    {
+      "id": "7714801436021902598",
+      "views": 53400,
+      "likes": 1435,
+      "coverText": "Ask him this before the year ends 🥹",
+      "slideText": [
+        {
+          "text": "What was our best moment this year?",
+          "options": [
+            "Our first trip",
+            "A random night in",
+            "Meeting your friends",
+            "A lazy Sunday together"
+          ]
+        },
+        {
+          "text": "What's one thing you want us to do next year?",
+          "options": [
+            "Travel somewhere new",
+            "Move in together",
+            "Learn something together",
+            "More date nights"
+          ]
+        },
+        {
+          "text": "Which version of me did you love most this year?",
+          "options": [
+            "The supportive one",
+            "The silly one",
+            "The brave one",
+            "The cozy one"
           ]
         }
       ]
