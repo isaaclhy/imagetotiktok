@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 83,
+  "postCount": 86,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -2953,6 +2953,78 @@
             "The brave one",
             "The cozy one"
           ]
+        }
+      ]
+    },
+    {
+      "id": "7715477247855004934",
+      "views": 351600,
+      "likes": 15000,
+      "coverText": "Ask him now",
+      "slideText": [
+        {
+          "text": "Marry me tomorrow or not see me for 10 years?",
+          "options": [
+            "Marry tomorrow",
+            "Wait 10 years",
+            "Marry today",
+            "Can't choose"
+          ]
+        },
+        {
+          "text": "If you had 60 seconds to make me cry for a million dollars, what would you do?",
+          "options": [
+            "Our inside jokes",
+            "Our late-night talks",
+            "The way you look at me",
+            "How easy this feels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7715240982190673173",
+      "views": 51000,
+      "likes": 2097,
+      "coverText": "say yes or no only 😭",
+      "slideText": [
+        {
+          "text": "Have you ever reread our messages just to smile?"
+        },
+        {
+          "text": "Do you think I changed you in any way?"
+        },
+        {
+          "text": "Have you ever missed me but didn't say it?"
+        },
+        {
+          "text": "Do you talk about me to other people?"
+        },
+        {
+          "text": "Would you still choose me if things got harder?"
+        }
+      ]
+    },
+    {
+      "id": "7714930171991575828",
+      "views": 59500,
+      "likes": 2557,
+      "coverText": "Promise you won't get mad... 🥹",
+      "slideText": [
+        {
+          "text": "When was a time I hurt you but you didn't tell me?"
+        },
+        {
+          "text": "If you were secretly struggling, would you tell me?"
+        },
+        {
+          "text": "What's the biggest red flag you've seen in me?"
+        },
+        {
+          "text": "What's something you lowkey think I need to stop doing?"
+        },
+        {
+          "text": "What do you think I always misunderstand about you?"
         }
       ]
     }
