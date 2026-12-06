@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 86,
+  "postCount": 89,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3025,6 +3025,99 @@
         },
         {
           "text": "What do you think I always misunderstand about you?"
+        }
+      ]
+    },
+    {
+      "id": "7714427985939549460",
+      "views": 50100,
+      "likes": 2048,
+      "coverText": "Yes or no? (ask your bf)",
+      "slideText": [
+        {
+          "text": "Have you ever smiled at a message from me before opening it?"
+        },
+        {
+          "text": "Do you think you talk differently with me than with everyone else?"
+        },
+        {
+          "text": "Have you ever wanted to call me but didn't know what excuse to use?"
+        },
+        {
+          "text": "If we met today, would you still be interested in getting to know me?"
+        },
+        {
+          "text": "Have you ever stayed awake longer just because we were talking?"
+        },
+        {
+          "text": "Do you think you know my habits better than I realize?"
+        },
+        {
+          "text": "Would your day feel noticeably different if we didn't talk at all?"
+        },
+        {
+          "text": "Do you still get a little excited when you see my name pop up?"
+        },
+        {
+          "text": "If I asked you right now, would you say I'm one of your favorite people?"
+        }
+      ]
+    },
+    {
+      "id": "7715479496123682100",
+      "views": 73800,
+      "likes": 2969,
+      "coverText": "Questions that'll have him crack tf up lol",
+      "slideText": [
+        {
+          "text": "If I were arrested, what would you immediately assume I did?"
+        },
+        {
+          "text": "If you had to survive one week living my exact life, what would break you first?"
+        },
+        {
+          "text": "If I were a food, what would I be and why?"
+        },
+        {
+          "text": "If you could give me one completely useless superpower, what would you choose?"
+        },
+        {
+          "text": "If our relationship had a ridiculous product warning, what would it say?"
+        }
+      ]
+    },
+    {
+      "id": "7715482479859109128",
+      "views": 104800,
+      "likes": 4419,
+      "coverText": "What made you fall for me? He has to pick 🥹",
+      "slideText": [
+        {
+          "text": "What made you fall first?",
+          "options": [
+            "Your laugh",
+            "Your eyes",
+            "How you talk",
+            "How you treat people"
+          ]
+        },
+        {
+          "text": "When did you know it wasn't just a crush?",
+          "options": [
+            "Our first long talk",
+            "When I missed you after a day",
+            "When I met your friends",
+            "The first goodbye"
+          ]
+        },
+        {
+          "text": "What keeps you falling?",
+          "options": [
+            "How you love me",
+            "How you grow",
+            "How fun you make life",
+            "All the little things"
+          ]
         }
       ]
     }
