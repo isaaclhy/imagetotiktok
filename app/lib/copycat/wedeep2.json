@@ -2,7 +2,7 @@
   "handle": "wedeep2",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 13,
+  "postCount": 18,
   "creditsUsed": 7,
   "creditsRemaining": 966,
   "posts": [
@@ -302,6 +302,118 @@
         },
         {
           "text": "What's a habit of mine you've grown weirdly attached to?"
+        }
+      ]
+    },
+    {
+      "id": "7714093616809004310",
+      "views": 247100,
+      "likes": 19100,
+      "coverText": "Questions every boyfriend should be able to answer",
+      "slideText": [
+        {
+          "text": "What was the first 'messy' side of me you saw that you actually liked?"
+        },
+        {
+          "text": "What's a tiny thing I do that makes you feel chosen?"
+        },
+        {
+          "text": "What's one thing about my personality you didn't expect?"
+        },
+        {
+          "text": "If we broke up tomorrow, what would you miss first?"
+        },
+        {
+          "text": "What makes you sure about me even on hard days?"
+        }
+      ]
+    },
+    {
+      "id": "7714092996894936342",
+      "views": 145000,
+      "likes": 7324,
+      "coverText": "5 hypothetical questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "You're blindfolded in a room with 20 other girls, and no one can speak. How would you know which one was me?"
+        },
+        {
+          "text": "Be honest - if you could mute me for one hour every day, what time would you choose?"
+        },
+        {
+          "text": "If I woke up tomorrow with no memory of us, would you try to make me fall in love with you again or would you let me go?"
+        },
+        {
+          "text": "What version of me did you fall in love with that you don't see anymore?"
+        },
+        {
+          "text": "What was it about me that made you stop looking?"
+        }
+      ]
+    },
+    {
+      "id": "7714091775735926038",
+      "views": 329600,
+      "likes": 13200,
+      "coverText": "5 funny questions to ask in your relationship",
+      "slideText": [
+        {
+          "text": "If you had to ban one word from my vocabulary, which one?"
+        },
+        {
+          "text": "What's the most 'me' thing you've ever seen me do?"
+        },
+        {
+          "text": "What's the most dramatic I've ever been over something small?"
+        },
+        {
+          "text": "If my personality was a meme, which one would it be?"
+        },
+        {
+          "text": "If I had a warning label, what would it say?"
+        }
+      ]
+    },
+    {
+      "id": "7714091113618902294",
+      "views": 286400,
+      "likes": 24500,
+      "coverText": "extra sweet questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "If your mom asked what kind of girlfriend I am, what would you say?"
+        },
+        {
+          "text": "What's something I do that makes you roll your eyes, but you secretly love?"
+        },
+        {
+          "text": "What would your younger self think if he saw you dating me?"
+        },
+        {
+          "text": "If I lost my memory, how would you win me back?"
+        }
+      ]
+    },
+    {
+      "id": "7711377843971689750",
+      "views": 190500,
+      "likes": 8874,
+      "coverText": "5 questions every girlfriend should be able to answer",
+      "slideText": [
+        {
+          "text": "When we first met, did I make you nervous or put you at ease?"
+        },
+        {
+          "text": "What made you realize I was boyfriend material?"
+        },
+        {
+          "text": "What makes me different from other guys?"
+        },
+        {
+          "text": "If a girl flirted with me right now, what's your move?"
+        },
+        {
+          "text": "What is one thing about us you never want to change?"
         }
       ]
     }

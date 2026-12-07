@@ -2,7 +2,7 @@
   "handle": "wedeepone",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 33,
+  "postCount": 36,
   "creditsUsed": 0,
   "creditsRemaining": 0,
   "posts": [
@@ -752,6 +752,72 @@
         },
         {
           "text": "What's a habit of mine that should annoy you but doesn't?"
+        }
+      ]
+    },
+    {
+      "id": "7715418727721831702",
+      "views": 395800,
+      "likes": 25900,
+      "coverText": "5 questions for late night talks",
+      "slideText": [
+        {
+          "text": "If all your closest friends told you I wasn’t right for you, would you listen to them?"
+        },
+        {
+          "text": "What’s a question you’ve wanted to ask me but haven’t found the right moment for?"
+        },
+        {
+          "text": "What’s something you wish we could do together but haven’t yet?"
+        },
+        {
+          "text": "Is there a memorable moment with me that you often think back to?"
+        },
+        {
+          "text": "What’s the best way for me to support you when you’re stressed?"
+        }
+      ]
+    },
+    {
+      "id": "7712818435180203286",
+      "views": 351700,
+      "likes": 19300,
+      "coverText": "Brave questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "If you could secretly read my texts with one person, who would you choose?"
+        },
+        {
+          "text": "If my best friend flirted with you, would you tell me right away?"
+        },
+        {
+          "text": "If your ex texted you “I miss you” right now, what exactly would you text back?"
+        },
+        {
+          "text": "If we broke up today, which girl would you hit up first?"
+        }
+      ]
+    },
+    {
+      "id": "7712816864602246422",
+      "views": 887200,
+      "likes": 39500,
+      "coverText": "weird questions to ask your gf",
+      "slideText": [
+        {
+          "text": "How many hotdogs could you eat before you'd stop being attracted to me?"
+        },
+        {
+          "text": "If a duck walked in here right now would you defend me or run?"
+        },
+        {
+          "text": "What would you name our first raccoon?"
+        },
+        {
+          "text": "Be honest, could you take a swan in a fight?"
+        },
+        {
+          "text": "If I started walking on all fours full time would you move out?"
         }
       ]
     }

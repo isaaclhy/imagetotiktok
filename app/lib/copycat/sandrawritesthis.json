@@ -2,7 +2,7 @@
   "handle": "sandrawritesthis",
   "platform": "tiktok",
   "minViews": 300000,
-  "postCount": 44,
+  "postCount": 47,
   "creditsUsed": 9,
   "creditsRemaining": 983,
   "posts": [
@@ -1124,6 +1124,135 @@
         },
         {
           "text": "If we switched bodies for 24 hours, what’s the first thing you’d do in my body?"
+        }
+      ]
+    },
+    {
+      "id": "7714835541308624159",
+      "views": 784000,
+      "likes": 28800,
+      "coverText": "Girls, send this to your boyfriend... and don’t get mad at his answers 👀",
+      "slideText": [
+        {
+          "text": "Be honest: what kind of girlfriend am I?",
+          "options": [
+            "A spoiled princess",
+            "Clingy but acts unbothered",
+            "Sweet with a serious attitude",
+            "Miss Independent... until she wants attention"
+          ]
+        },
+        {
+          "text": "What am I REALLY like over text?",
+          "options": [
+            "Double-texting when you don't reply",
+            "Sending whole essays when I'm upset",
+            "Taking hours to reply like nothing happened",
+            "Spamming you with TikToks all day"
+          ]
+        },
+        {
+          "text": "What's my most underrated green flag?",
+          "options": [
+            "I always have your back",
+            "I notice the little things",
+            "I make you feel wanted",
+            "I give you space without taking it personally"
+          ]
+        },
+        {
+          "text": "What's my biggest red flag that I don't realize I have?",
+          "options": [
+            "I overthink everything",
+            "I expect you to read my mind",
+            "I get jealous but won't admit it",
+            "I shut down instead of talking things out"
+          ]
+        },
+        {
+          "text": "If your friends asked whether I'm \"the one,\" what would you say?",
+          "options": [
+            "\"I'd marry her tomorrow.\"",
+            "\"I think she is, but I need more time.\"",
+            "\"I love her, but I'm honestly not sure.\"",
+            "\"I don't see a future with her.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7714473434029264159",
+      "views": 325700,
+      "likes": 13400,
+      "coverText": "5 questions your girlfriend should have an answer to 👀",
+      "slideText": [
+        {
+          "text": "When we first met, were you into me right away, or did I have to grow on you?"
+        },
+        {
+          "text": "What was the first thing I did that made you think, \"Okay, he’s actually boyfriend material\"?"
+        },
+        {
+          "text": "What’s one thing I do better than any guy you’ve dated?"
+        },
+        {
+          "text": "What’s something you’ve told your friends about me but never told me?"
+        },
+        {
+          "text": "If your best friend asked whether you could see yourself marrying me, what would you say?"
+        }
+      ]
+    },
+    {
+      "id": "7714120872075726110",
+      "views": 568600,
+      "likes": 25700,
+      "coverText": "5 questions to ask your boyfriend if you can handle the answers 👀",
+      "slideText": [
+        {
+          "text": "Be honest: do you ever miss being single?",
+          "options": [
+            "Not even a little",
+            "Only when we fight",
+            "I miss the freedom, not the dating",
+            "More than I’d like to admit"
+          ]
+        },
+        {
+          "text": "What’s one thing about me you still can’t figure out?",
+          "options": [
+            "What you’re thinking when you go quiet",
+            "Why you overthink certain things",
+            "What you actually need when you’re upset",
+            "What you see in me"
+          ]
+        },
+        {
+          "text": "What about me intimidates you the most?",
+          "options": [
+            "How independent you are",
+            "How easily you see through me",
+            "How intensely you feel things",
+            "How high your standards are"
+          ]
+        },
+        {
+          "text": "What do you wish you could tell me without hurting my feelings?",
+          "options": [
+            "I need more time to myself",
+            "I wish you trusted me more",
+            "I miss how we were in the beginning",
+            "I don’t always feel appreciated"
+          ]
+        },
+        {
+          "text": "If you could go back to the day we met, would you still choose me?",
+          "options": [
+            "In a heartbeat",
+            "Yes, but I’d do things differently",
+            "Only if we could change a few things",
+            "I honestly don’t know"
+          ]
         }
       ]
     }
