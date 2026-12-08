@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 90,
+  "postCount": 92,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3153,6 +3153,85 @@
             "I'll communicate instead of giving up",
             "I'll love you even on difficult days"
           ]
+        }
+      ]
+    },
+    {
+      "id": "7716502402488110354",
+      "views": 54100,
+      "likes": 2181,
+      "coverText": "Girls, send this to him and see how he REALLY sees you 👀",
+      "slideText": [
+        {
+          "text": "What kind of girlfriend am I to you?",
+          "options": [
+            "Your spoiled princess",
+            "Secretly clingy",
+            "Sweet with an attitude",
+            "Miss Independent"
+          ]
+        },
+        {
+          "text": "What am I like over text?",
+          "options": [
+            "Double texter",
+            "Dry texter",
+            "Paragraph texter",
+            "Random spammer"
+          ]
+        },
+        {
+          "text": "What's my biggest green flag as a girlfriend?",
+          "options": [
+            "Always supportive",
+            "Loyal to a fault",
+            "Very affectionate",
+            "I understand you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7715228060286586132",
+      "views": 50800,
+      "likes": 1831,
+      "coverText": "12 Questions to ask your Boyfriend",
+      "slideText": [
+        {
+          "text": "If someone asked what I am to you, what would you say?"
+        },
+        {
+          "text": "What are 3 things you love about me?"
+        },
+        {
+          "text": "What makes me different to other girls you've dated/talked to in the past?"
+        },
+        {
+          "text": "What do you dislike about me?"
+        },
+        {
+          "text": "What's your favorite thing about me?"
+        },
+        {
+          "text": "What was your first impression of me?"
+        },
+        {
+          "text": "What are 3 things I say a lot?"
+        },
+        {
+          "text": "What is one thing you hope for our future?"
+        },
+        {
+          "text": "If we were together right now, what would we be doing?"
+        },
+        {
+          "text": "What would you be doing right now if we never met?"
+        },
+        {
+          "text": "How was your life before we got together?"
+        },
+        {
+          "text": "Will I forever hold a special place in your heart?"
         }
       ]
     }
