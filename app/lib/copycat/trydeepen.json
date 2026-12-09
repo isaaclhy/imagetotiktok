@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 92,
+  "postCount": 93,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3232,6 +3232,29 @@
         },
         {
           "text": "Will I forever hold a special place in your heart?"
+        }
+      ]
+    },
+    {
+      "id": "7716470424053255444",
+      "views": 68300,
+      "likes": 3200,
+      "coverText": "Send this to your girlfriend... if you're brave",
+      "slideText": [
+        {
+          "text": "Would you get jealous if another girl kept asking me for help every day?"
+        },
+        {
+          "text": "A girl casually tells me, \"You're exactly my type.\" What's your first reaction?"
+        },
+        {
+          "text": "If another girl hugged me goodbye for a little too long, what would you do?"
+        },
+        {
+          "text": "Someone asks if I'm single before noticing you're right there. What would you do?"
+        },
+        {
+          "text": "If another girl asked for my hoodie because she was cold, what would you say?"
         }
       ]
     }
