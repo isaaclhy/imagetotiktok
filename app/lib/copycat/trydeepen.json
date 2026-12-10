@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 93,
+  "postCount": 96,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3255,6 +3255,108 @@
         },
         {
           "text": "If another girl asked for my hoodie because she was cold, what would you say?"
+        }
+      ]
+    },
+    {
+      "id": "7717415957341211956",
+      "views": 58300,
+      "likes": 2246,
+      "coverText": "Don't be shy... I want honest answers. 😉",
+      "slideText": [
+        {
+          "text": "When did you first feel tempted to kiss me?",
+          "options": [
+            "Our first date",
+            "During a random moment",
+            "Before we even started dating"
+          ]
+        },
+        {
+          "text": "What makes you feel most attracted to me?",
+          "options": [
+            "My confidence",
+            "My personality",
+            "The way I look at you"
+          ]
+        },
+        {
+          "text": "What's something romantic you'd love for us to do?",
+          "options": [
+            "A spontaneous getaway",
+            "A candlelit date",
+            "A night with no distractions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7716997153851182388",
+      "views": 71300,
+      "likes": 2688,
+      "coverText": "Your boyfriend has to pick. No 'it depends' allowed",
+      "slideText": [
+        {
+          "text": "Which version of me do you secretly like most?",
+          "options": [
+            "Just woke up, messy hair",
+            "Dressed up for date night",
+            "In your hoodie, no makeup",
+            "Laughing way too loud"
+          ]
+        },
+        {
+          "text": "What would you miss first if I left for a month?",
+          "options": [
+            "My good morning texts",
+            "My random voice notes",
+            "Falling asleep next to me",
+            "Me stealing your food"
+          ]
+        },
+        {
+          "text": "What makes you proudest to be with me?",
+          "options": [
+            "How I treat people",
+            "How hard I work",
+            "How I make you laugh",
+            "How I look next to you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7716659617949814037",
+      "views": 59300,
+      "likes": 1570,
+      "coverText": "She's wifey if she gets these 3 right 💍",
+      "slideText": [
+        {
+          "text": "I've had the worst day ever. What do I want from you first?",
+          "options": [
+            "A hug, zero questions",
+            "Food, then we talk",
+            "Ten quiet minutes alone",
+            "To rant while you listen"
+          ]
+        },
+        {
+          "text": "What's the fastest way to make me laugh when I'm grumpy?",
+          "options": [
+            "Your terrible impressions",
+            "A dance in the kitchen",
+            "Sending me a dumb meme",
+            "Pretending to be mad too"
+          ]
+        },
+        {
+          "text": "What would I order if you picked dinner for me?",
+          "options": [
+            "The usual, no surprises",
+            "Whatever has the most cheese",
+            "Something new to impress you",
+            "Half of whatever you get"
+          ]
         }
       ]
     }
