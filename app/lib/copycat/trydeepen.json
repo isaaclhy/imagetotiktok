@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 96,
+  "postCount": 97,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3356,6 +3356,41 @@
             "Whatever has the most cheese",
             "Something new to impress you",
             "Half of whatever you get"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7717367160619748628",
+      "views": 57200,
+      "likes": 2244,
+      "coverText": "Ask her before 2026 ends",
+      "slideText": [
+        {
+          "text": "If you lost me tomorrow, what's the one thing you'd miss the most?",
+          "options": [
+            "Your voice",
+            "Your presence",
+            "Our talks",
+            "Our little things"
+          ]
+        },
+        {
+          "text": "What do I give you that you never knew you needed?",
+          "options": [
+            "Peace",
+            "Confidence",
+            "Comfort",
+            "Motivation"
+          ]
+        },
+        {
+          "text": "What should we do together before the year is over?",
+          "options": [
+            "One last road trip",
+            "A proper fancy date",
+            "A full day doing nothing",
+            "Something brand new"
           ]
         }
       ]
