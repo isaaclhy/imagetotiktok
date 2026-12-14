@@ -2,7 +2,7 @@
   "handle": "wedeep2",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 18,
+  "postCount": 21,
   "creditsUsed": 7,
   "creditsRemaining": 966,
   "posts": [
@@ -414,6 +414,72 @@
         },
         {
           "text": "What is one thing about us you never want to change?"
+        }
+      ]
+    },
+    {
+      "id": "7716596658745773334",
+      "views": 521400,
+      "likes": 42200,
+      "coverText": "Late-night questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "What’s the weirdest thing about me that you find attractive?"
+        },
+        {
+          "text": "What’s something about me you understand better than anyone else?"
+        },
+        {
+          "text": "If you could relive one moment from our relationship, which one would you choose?"
+        },
+        {
+          "text": "What’s one thing you’re secretly afraid could change between us?"
+        }
+      ]
+    },
+    {
+      "id": "7716596048193572099",
+      "views": 151700,
+      "likes": 7713,
+      "coverText": "Flirty questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "How can you tell when I want you to kiss me?"
+        },
+        {
+          "text": "What's something about me you didn't expect to find so attractive?"
+        },
+        {
+          "text": "What was the first thing I did that made you think, \"He's different\"?"
+        },
+        {
+          "text": "What do I do that always makes you weak?"
+        },
+        {
+          "text": "What's a compliment you've never given me but think about?"
+        }
+      ]
+    },
+    {
+      "id": "7716595765300170006",
+      "views": 235300,
+      "likes": 15000,
+      "coverText": "5 questions for late night conversations",
+      "slideText": [
+        {
+          "text": "If all your closest friends told you I wasn’t right for you, would you listen to them?"
+        },
+        {
+          "text": "What’s a question you’ve wanted to ask me but haven’t found the right moment for?"
+        },
+        {
+          "text": "What’s something you wish we could do together but haven’t yet?"
+        },
+        {
+          "text": "Is there a memorable moment with me that you often think back to?"
+        },
+        {
+          "text": "What’s the best way for me to support you when you’re stressed?"
         }
       ]
     }

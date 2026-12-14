@@ -2,7 +2,7 @@
   "handle": "sandrawritesthis",
   "platform": "tiktok",
   "minViews": 300000,
-  "postCount": 47,
+  "postCount": 48,
   "creditsUsed": 9,
   "creditsRemaining": 983,
   "posts": [
@@ -1252,6 +1252,59 @@
             "Yes, but I’d do things differently",
             "Only if we could change a few things",
             "I honestly don’t know"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7716704407424945439",
+      "views": 407000,
+      "likes": 14500,
+      "coverText": "Girls, let your boyfriend describe you in 5 picks. #5 might start a fight 👀",
+      "slideText": [
+        {
+          "text": "If I were a drink, what would I be?",
+          "options": [
+            "Iced coffee — sweet, expensive, and a little extra",
+            "Energy drink — addictive but exhausting",
+            "Hot chocolate — comforting but clingy",
+            "Tequila — fun until someone cries"
+          ]
+        },
+        {
+          "text": "Which animal am I most like?",
+          "options": [
+            "Black cat — affectionate, but only on my terms",
+            "Golden retriever — obsessed with you, and it shows",
+            "Chihuahua — cute with a serious attitude problem",
+            "Raccoon — adorable, chaotic, and slightly unhinged"
+          ]
+        },
+        {
+          "text": "What's the weather forecast for my mood?",
+          "options": [
+            "Sunny, with a chance of attitude",
+            "Thunderstorms with zero warning",
+            "99% chance of overthinking",
+            "All four seasons before noon"
+          ]
+        },
+        {
+          "text": "If I came with a warning label, what would it say?",
+          "options": [
+            "Needs attention. Will deny it.",
+            "Do NOT tell her to calm down.",
+            "Will bring up arguments from three years ago.",
+            "\"Do whatever you want\" is NOT permission."
+          ]
+        },
+        {
+          "text": "If your friends asked for an honest review of dating me, what would you say?",
+          "options": [
+            "She's the best thing that's ever happened to me.",
+            "She's my favorite headache.",
+            "It's a full-time job, but I'd never quit.",
+            "I love her, but I have to watch what I say."
           ]
         }
       ]

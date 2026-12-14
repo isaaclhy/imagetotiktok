@@ -2,7 +2,7 @@
   "handle": "wedeepone",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 36,
+  "postCount": 39,
   "creditsUsed": 0,
   "creditsRemaining": 0,
   "posts": [
@@ -818,6 +818,75 @@
         },
         {
           "text": "If I started walking on all fours full time would you move out?"
+        }
+      ]
+    },
+    {
+      "id": "7715420267031432470",
+      "views": 687300,
+      "likes": 38100,
+      "coverText": "5 questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "If your mom asked what kind of boyfriend I am, what would you say?"
+        },
+        {
+          "text": "What's one thing I do that makes you roll your eyes but secretly love?"
+        },
+        {
+          "text": "What's the first thing you told your best friend about me?"
+        },
+        {
+          "text": "What would your younger self think if she saw you dating me?"
+        },
+        {
+          "text": "What do you love about us that other couples don't have?"
+        }
+      ]
+    },
+    {
+      "id": "7715421791283383574",
+      "views": 283600,
+      "likes": 14500,
+      "coverText": "Weirdly specific questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "What do I smell like. you have to be specific?"
+        },
+        {
+          "text": "Which of my shirts is secretly your favorite and why that one?"
+        },
+        {
+          "text": "What's the exact face I make that means you're in trouble?"
+        },
+        {
+          "text": "How do I sit when I'm pretending to listen to you?"
+        },
+        {
+          "text": "What's my most predictable move that I genuinely think is spontaneous?"
+        }
+      ]
+    },
+    {
+      "id": "7718009734829280534",
+      "views": 249800,
+      "likes": 17700,
+      "coverText": "5 super sweet things to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "When was the first time you felt sure about “us”?"
+        },
+        {
+          "text": "If you could ask me anything with no fear, what would it be?"
+        },
+        {
+          "text": "What’s a small thing I do that you didn’t expect to love so much?"
+        },
+        {
+          "text": "How do you describe our relationship to others?"
+        },
+        {
+          "text": "What’s something I do that makes you feel deeply understood?"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "handle": "ihavesolutionsforlove",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 54,
+  "postCount": 56,
   "creditsUsed": 10,
   "creditsRemaining": 966,
   "posts": [
@@ -1457,6 +1457,94 @@
         },
         {
           "text": "If we were alone right now and neither of us had to be shy, what would you do first?"
+        }
+      ]
+    },
+    {
+      "id": "7718162070193065230",
+      "views": 319100,
+      "likes": 13900,
+      "coverText": "Make your boyfriend pick ONE (no \"all of the above\")",
+      "slideText": [
+        {
+          "text": "If you were bragging about me to your friends, what would you say first?",
+          "options": [
+            "She's gorgeous.",
+            "She's hilarious.",
+            "She's ridiculously smart.",
+            "She treats me better than anyone ever has."
+          ]
+        },
+        {
+          "text": "What's the first word that comes to mind when you think of me?",
+          "options": [
+            "Home",
+            "Trouble",
+            "Sunshine",
+            "Mine"
+          ]
+        },
+        {
+          "text": "If you had to give up ONE of these for a month, which would it be?",
+          "options": [
+            "My kisses",
+            "Our cuddles",
+            "My goodnight calls",
+            "My random \"I love you\" texts"
+          ]
+        },
+        {
+          "text": "Which of my \"annoying\" habits would you secretly miss?",
+          "options": [
+            "Stealing your food",
+            "Sending you 10 TikToks in a row",
+            "Asking if you're mad at me",
+            "Getting a little jealous"
+          ]
+        },
+        {
+          "text": "Which of these is hardest for you to admit to me?",
+          "options": [
+            "\"I was wrong.\"",
+            "\"I get jealous sometimes.\"",
+            "\"I need reassurance, too.\"",
+            "\"I'm scared of losing you.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7717790479701609741",
+      "views": 132600,
+      "likes": 5026,
+      "coverText": "3 questions to ask your girlfriend (try not to get offended 👀)",
+      "slideText": [
+        {
+          "text": "What did you get totally wrong about me when we first met?",
+          "options": [
+            "I thought you were a player",
+            "I thought you were full of yourself",
+            "I thought you weren't into me",
+            "I didn't think you were my type"
+          ]
+        },
+        {
+          "text": "If you had to give me a brutally honest nickname, what would it be?",
+          "options": [
+            "Golden Retriever",
+            "Mr. Always Right",
+            "Drama King",
+            "Mr. Clingy"
+          ]
+        },
+        {
+          "text": "What's something I do that drives you crazy but you'd miss if I stopped?",
+          "options": [
+            "Double-texting you",
+            "Stealing your food",
+            "Asking you to text me when you get home",
+            "Trying to make you laugh when you're mad"
+          ]
         }
       ]
     }
