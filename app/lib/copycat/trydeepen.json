@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 98,
+  "postCount": 99,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3418,6 +3418,41 @@
             "How I make you feel",
             "Something I do without noticing"
           ]
+        }
+      ]
+    },
+    {
+      "id": "7719534221009734930",
+      "views": 76200,
+      "likes": 2917,
+      "coverText": "9 spicy questions you should ask them",
+      "slideText": [
+        {
+          "text": "If someone asks what makes me attractive, what would you tell them first?"
+        },
+        {
+          "text": "What's the first thing you noticed about me that you liked?"
+        },
+        {
+          "text": "What's a compliment you've never given me but think about?"
+        },
+        {
+          "text": "What's one thing about me that always gets your attention?"
+        },
+        {
+          "text": "What's something about me you wish others could see?"
+        },
+        {
+          "text": "What's something about me you're scared to tell anyone?"
+        },
+        {
+          "text": "When was the last time I took your breath away?"
+        },
+        {
+          "text": "What's one thing you wish you could show everyone about me?"
+        },
+        {
+          "text": "What's the most surprising thing you've learned about me?"
         }
       ]
     }
