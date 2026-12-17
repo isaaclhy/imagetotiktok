@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 99,
+  "postCount": 100,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3453,6 +3453,41 @@
         },
         {
           "text": "What's the most surprising thing you've learned about me?"
+        }
+      ]
+    },
+    {
+      "id": "7720048279039249685",
+      "views": 59500,
+      "likes": 1774,
+      "coverText": "Spicy questions. No dodging. 🌶️",
+      "slideText": [
+        {
+          "text": "What makes me hardest to resist?",
+          "options": [
+            "My face",
+            "My voice",
+            "My attitude",
+            "The way I look at you"
+          ]
+        },
+        {
+          "text": "What kind of flirting gets you the most?",
+          "options": [
+            "Teasing",
+            "Eye contact",
+            "Touching",
+            "Dirty jokes"
+          ]
+        },
+        {
+          "text": "When am I most attractive to you?",
+          "options": [
+            "When I'm dressed up",
+            "When I'm being confident",
+            "When I'm being cute",
+            "When I know exactly what I'm doing"
+          ]
         }
       ]
     }
