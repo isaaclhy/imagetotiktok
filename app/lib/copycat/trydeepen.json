@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 100,
+  "postCount": 102,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3487,6 +3487,73 @@
             "When I'm being confident",
             "When I'm being cute",
             "When I know exactly what I'm doing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7720348534976859412",
+      "views": 133400,
+      "likes": 5281,
+      "coverText": "3 flirty questions for your girlfriend",
+      "slideText": [
+        {
+          "text": "What's my \"I want a kiss\" signal?",
+          "options": [
+            "Eye contact",
+            "Lip bite",
+            "Closer hug",
+            "Quiet smile?"
+          ]
+        },
+        {
+          "text": "What's one thing you didn't expect to like about me?",
+          "options": [
+            "My laugh",
+            "My honesty",
+            "My clinginess",
+            "My weirdness?"
+          ]
+        },
+        {
+          "text": "What was your first \"he's different\" thought?",
+          "options": [
+            "He listens",
+            "He's calm",
+            "He's real",
+            "He remembers?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7719749639854886165",
+      "views": 51100,
+      "likes": 1594,
+      "coverText": "If we had a baby... 👶",
+      "slideText": [
+        {
+          "text": "Who names our baby?",
+          "options": [
+            "Me",
+            "You",
+            "We combine two names and create a disaster"
+          ]
+        },
+        {
+          "text": "Our baby wakes up at 2am.",
+          "options": [
+            "I get up",
+            "You get up",
+            "We both say \"It's your turn\""
+          ]
+        },
+        {
+          "text": "The baby clearly prefers one of us. You...",
+          "options": [
+            "Find it adorable",
+            "Get secretly jealous",
+            "Try too hard to win them over"
           ]
         }
       ]
