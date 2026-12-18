@@ -1,13 +1,18 @@
 import { splitCopycatQuestionAndOptions } from '@/app/lib/copycat/flamingo-cards';
-import { paintImageTemplate2Q5Promo } from '@/app/lib/image-template-2-cover';
+import {
+  imageTemplate2Q5PromoTextCeiling,
+  paintImageTemplate2Q5Promo,
+} from '@/app/lib/image-template-2-cover';
 
 /**
  * Pink paper highlighter (image template 33).
  *
  * Candy-pink cardstock, chunky marker handwriting, and opaque lemon capsules
  * behind a few words. The cover adds a drawn red heart. A small "Spill It"
- * mark sits where the reference carousel had its handle. The last slide is
- * template 2's App Store mock on the same paper.
+ * mark sits where the reference carousel had its handle. The last question
+ * keeps its copy and closes with template 2's App Store promo (same mock,
+ * "Download for more questions!" label in TikTok Sans, and the same crop).
+ * There is no extra CTA slide.
  *
  * Delicious Handrawn is the drawn face: at the reference cap height it fits
  * a full line the way that carousel does. Gochi Hand is the fallback. It is
@@ -16,8 +21,11 @@ import { paintImageTemplate2Q5Promo } from '@/app/lib/image-template-2-cover';
  * stopped reading as that chunky hand.
  */
 export const IMAGE_TEMPLATE33_QUESTION_COUNT = 5;
-export const IMAGE_TEMPLATE33_SLIDE_COUNT = IMAGE_TEMPLATE33_QUESTION_COUNT + 2;
-export const IMAGE_TEMPLATE33_CTA_TAB = IMAGE_TEMPLATE33_SLIDE_COUNT - 1;
+export const IMAGE_TEMPLATE33_SLIDE_COUNT = IMAGE_TEMPLATE33_QUESTION_COUNT + 1;
+/** Last question. The App Store mock sits on this slide. */
+export const IMAGE_TEMPLATE33_CTA_TAB = IMAGE_TEMPLATE33_QUESTION_COUNT;
+/** Template 2's CTA label face. The card copy stays handwritten. */
+const CTA_LABEL_FONT = '"TikTok Sans", system-ui, sans-serif';
 
 export const IMAGE_TEMPLATE33_PAPER = '#FCB3D9';
 export const IMAGE_TEMPLATE33_INK = '#0A0505';
@@ -716,14 +724,15 @@ function fitSize(
   width: number,
   height: number,
   cover: boolean,
-  fontFamily: string
-): { fontSize: number; pitch: number; top: number; left: number; maxWidth: number; heartSlot: number } {
+  fontFamily: string,
+  inkBottom?: number
+): { fontSize: number; pitch: number; top: number; left: number; maxWidth: number; heartSlot: number; height: number } {
   const left = width * (cover ? COVER_LEFT : BODY_LEFT);
   const maxWidth = width * (cover ? COVER_WIDTH : BODY_WIDTH);
   let fontSize = width * (cover ? COVER_SIZE : BODY_SIZE);
   const minSize = width * (cover ? 0.07 : 0.045);
   const markTop = height * MARK_CENTER - width * MARK_SIZE * 0.7;
-  const bottom = markTop - height * 0.035;
+  const bottom = inkBottom ?? markTop - height * 0.035;
   ctx.font = `400 ${fontSize}px ${fontFamily}`;
   const measure = (size: number) => {
     const pitch = size * (cover ? COVER_LEADING : BODY_LEADING);
@@ -744,7 +753,7 @@ function fitSize(
     const anchored = height * (laid.lines === 1 ? 0.34 : 0.244);
     if (anchored + laid.height < bottom) top = anchored;
   }
-  return { fontSize, pitch: laid.pitch, top, left, maxWidth, heartSlot: laid.heartSlot };
+  return { fontSize, pitch: laid.pitch, top, left, maxWidth, heartSlot: laid.heartSlot, height: laid.height };
 }
 
 export function paintTemplate33Slide(
@@ -774,11 +783,33 @@ export function paintTemplate33Slide(
   paintPaper(ctx, width, height);
 
   if (isCta) {
+    const ceiling = imageTemplate2Q5PromoTextCeiling(width, height);
+    const copy = slideCopy(options.text);
+    const tokens = tokensFrom(copy, false);
+    let textBottom = 0;
+    if (tokens.length) {
+      const fitted = fitSize(ctx, tokens, width, height, false, fontFamily, ceiling);
+      ctx.font = `400 ${fitted.fontSize}px ${fontFamily}`;
+      paintLines(
+        ctx,
+        width,
+        tokens,
+        fitted.fontSize,
+        fitted.pitch,
+        fitted.left,
+        fitted.maxWidth,
+        fitted.top,
+        false,
+        fontFamily
+      );
+      textBottom = fitted.top + fitted.height;
+    }
     paintImageTemplate2Q5Promo(ctx, width, height, {
       promo: options.promo ?? null,
-      fontFamily: options.labelFontFamily ?? fontFamily,
+      fontFamily: CTA_LABEL_FONT,
       textColor: IMAGE_TEMPLATE33_INK,
-      fontWeight: 400,
+      textBottom,
+      fontWeight: 700,
     });
     return;
   }

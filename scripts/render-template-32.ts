@@ -11,6 +11,7 @@ const H = 1440;
 GlobalFonts.registerFromPath('public/fonts/fraunces/Fraunces-Black.ttf', 'Fraunces');
 GlobalFonts.registerFromPath('public/fonts/fraunces/Fraunces-Medium.ttf', 'Fraunces');
 GlobalFonts.registerFromPath('public/fonts/fraunces/Fraunces-SemiBoldItalic.ttf', 'Fraunces');
+GlobalFonts.registerFromPath('public/fonts/tiktok-sans/TikTokSans-700.ttf', 'TikTok Sans');
 
 function renderSlide(path, options) {
   const canvas = createCanvas(W, H);
@@ -50,9 +51,9 @@ async function main() {
     isCta: false,
   });
   renderSlide(`${outDir}/cta.png`, {
-    text: '',
-    tabIndex: 6,
-    slideCount: 7,
+    text: question,
+    tabIndex: 5,
+    slideCount: 6,
     isCover: false,
     isCta: true,
     promo,

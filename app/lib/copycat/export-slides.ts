@@ -497,7 +497,7 @@ async function paintSlide(
       isCta: slide.isCta,
       promo,
       fontFamily: IMAGE_TEMPLATE33_FONT_STACK,
-      labelFontFamily: IMAGE_TEMPLATE33_FONT_STACK,
+      labelFontFamily: '"TikTok Sans", system-ui, sans-serif',
     });
     return canvasBlob(canvas);
   }
