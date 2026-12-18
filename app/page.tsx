@@ -595,6 +595,7 @@ const COPYCAT_COMPETITORS = [
   { id: 'sandra-writes-this', label: 'Sandra writes this' },
   { id: 'wedeep2', label: 'wedeep2' },
   { id: 'i-have-solutions-for-love', label: 'I have solutions for love' },
+  { id: 'hayleyca24', label: 'hayleyca24' },
 ] as const;
 
 type CopycatCompetitorId = (typeof COPYCAT_COMPETITORS)[number]['id'];

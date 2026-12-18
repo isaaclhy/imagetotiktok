@@ -34,6 +34,7 @@ import { getMisunderstoodCou4Posts } from '@/app/lib/copycat/misunderstood-cou4'
 import { getSandraWritesThisPosts } from '@/app/lib/copycat/sandrawritesthis';
 import { getWeDeep2Posts } from '@/app/lib/copycat/wedeep2';
 import { getIHaveSolutionsForLovePosts } from '@/app/lib/copycat/ihavesolutionsforlove';
+import { getHayleyCa24Posts } from '@/app/lib/copycat/hayleyca24';
 
 function shuffle<T>(items: T[]): T[] {
   const next = [...items];
@@ -80,6 +81,7 @@ function posts(): CopycatPost[] {
     ...getSandraWritesThisPosts(),
     ...getWeDeep2Posts(),
     ...getIHaveSolutionsForLovePosts(),
+    ...getHayleyCa24Posts(),
   ];
 }
 
