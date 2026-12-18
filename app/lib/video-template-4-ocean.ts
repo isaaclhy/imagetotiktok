@@ -28,6 +28,7 @@ import { getMisunderstoodCou4Posts } from '@/app/lib/copycat/misunderstood-cou4'
 import { getSandraWritesThisPosts } from '@/app/lib/copycat/sandrawritesthis';
 import { getWeDeep2Posts } from '@/app/lib/copycat/wedeep2';
 import { getIHaveSolutionsForLovePosts } from '@/app/lib/copycat/ihavesolutionsforlove';
+import { getHayleyCa24Posts } from '@/app/lib/copycat/hayleyca24';
 
 export const VIDEO_TEMPLATE4_PEXELS_QUERY = 'ocean sunset';
 export const VIDEO_TEMPLATE4_LABELS = [
@@ -58,6 +59,7 @@ export const VIDEO_TEMPLATE4_COMPETITORS = [
   { id: 'sandra-writes-this', label: 'Sandra writes this' },
   { id: 'wedeep2', label: 'wedeep2' },
   { id: 'i-have-solutions-for-love', label: 'I have solutions for love' },
+  { id: 'hayleyca24', label: 'hayleyca24' },
 ] as const;
 
 export type VideoTemplate4CompetitorId = (typeof VIDEO_TEMPLATE4_COMPETITORS)[number]['id'];
@@ -130,6 +132,8 @@ function postsForCompetitor(id: VideoTemplate4CompetitorId): CopycatPost[] {
       return getWeDeep2Posts();
     case 'i-have-solutions-for-love':
       return getIHaveSolutionsForLovePosts();
+    case 'hayleyca24':
+      return getHayleyCa24Posts();
   }
 }
 

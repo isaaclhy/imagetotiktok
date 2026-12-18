@@ -32,6 +32,7 @@ import { getMisunderstoodCou4Posts } from '@/app/lib/copycat/misunderstood-cou4'
 import { getSandraWritesThisPosts } from '@/app/lib/copycat/sandrawritesthis';
 import { getWeDeep2Posts } from '@/app/lib/copycat/wedeep2';
 import { getIHaveSolutionsForLovePosts } from '@/app/lib/copycat/ihavesolutionsforlove';
+import { getHayleyCa24Posts } from '@/app/lib/copycat/hayleyca24';
 
 /**
  * Funny / chaotic question stems for image template 24.
@@ -102,6 +103,7 @@ function copycatBuckets(): { chaotic: string[]; rest: string[] } {
   collectStems(getSandraWritesThisPosts(), into);
   collectStems(getWeDeep2Posts(), into);
   collectStems(getIHaveSolutionsForLovePosts(), into);
+  collectStems(getHayleyCa24Posts(), into);
   const chaotic: string[] = [];
   const rest: string[] = [];
   for (const stem of into.values()) {

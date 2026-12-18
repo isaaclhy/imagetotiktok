@@ -33,6 +33,7 @@ import { getMisunderstoodCou4Posts } from '@/app/lib/copycat/misunderstood-cou4'
 import { getSandraWritesThisPosts } from '@/app/lib/copycat/sandrawritesthis';
 import { getWeDeep2Posts } from '@/app/lib/copycat/wedeep2';
 import { getIHaveSolutionsForLovePosts } from '@/app/lib/copycat/ihavesolutionsforlove';
+import { getHayleyCa24Posts } from '@/app/lib/copycat/hayleyca24';
 
 type ChoiceBody = {
   body: string;
@@ -93,6 +94,7 @@ function choicePool(): ChoiceBody[] {
   collect(getSandraWritesThisPosts(), into);
   collect(getWeDeep2Posts(), into);
   collect(getIHaveSolutionsForLovePosts(), into);
+  collect(getHayleyCa24Posts(), into);
   cached = [...into.values()];
   return cached;
 }
