@@ -1,5 +1,8 @@
 import { splitCopycatQuestionAndOptions } from '@/app/lib/copycat/flamingo-cards';
-import { paintImageTemplate2Q5Promo } from '@/app/lib/image-template-2-cover';
+import {
+  imageTemplate2Q5PromoTextCeiling,
+  paintImageTemplate2Q5Promo,
+} from '@/app/lib/image-template-2-cover';
 
 /**
  * Wavy olive stripes with a pink blob (image template 32).
@@ -7,20 +10,25 @@ import { paintImageTemplate2Q5Promo } from '@/app/lib/image-template-2-cover';
  * Full-bleed diagonal ribbons, olive and pale mint, with a paper grain.
  * A large pink squircle sits in the centre with a hard dark-olive shadow
  * down and to the right. Cover type is Fraunces Black, centred, with a
- * small italic "[spill it]" under it. Question slides reuse the same field
+ * small italic "Spill It" under it. Question slides reuse the same field
  * and blob. Lettered or numbered choices sit under the question in a lighter
- * weight of the same serif. The last slide is template 2's App Store mock.
+ * weight of the same serif. The last question keeps its copy and closes with
+ * template 2's App Store promo (same mock, "Download for more questions!"
+ * label in TikTok Sans, and the same crop). There is no extra CTA slide.
  */
 export const IMAGE_TEMPLATE32_QUESTION_COUNT = 5;
-export const IMAGE_TEMPLATE32_SLIDE_COUNT = IMAGE_TEMPLATE32_QUESTION_COUNT + 2;
-export const IMAGE_TEMPLATE32_CTA_TAB = IMAGE_TEMPLATE32_SLIDE_COUNT - 1;
+export const IMAGE_TEMPLATE32_SLIDE_COUNT = IMAGE_TEMPLATE32_QUESTION_COUNT + 1;
+/** Last question. The App Store mock sits on this slide. */
+export const IMAGE_TEMPLATE32_CTA_TAB = IMAGE_TEMPLATE32_QUESTION_COUNT;
 
 export const IMAGE_TEMPLATE32_OLIVE = '#6E7C3B';
 export const IMAGE_TEMPLATE32_MINT = '#E2EACE';
 export const IMAGE_TEMPLATE32_PINK = '#F2ACD0';
 export const IMAGE_TEMPLATE32_INK = '#1F2A14';
 export const IMAGE_TEMPLATE32_SHADOW = '#444E21';
-export const IMAGE_TEMPLATE32_MARK = '[spill it]';
+export const IMAGE_TEMPLATE32_MARK = 'Spill It';
+/** Template 2's CTA label face. The question type stays Fraunces. */
+const CTA_LABEL_FONT = '"TikTok Sans", system-ui, sans-serif';
 
 export const IMAGE_TEMPLATE32_FONT_STACK =
   '"Fraunces", "Libre Baskerville", Georgia, "Times New Roman", serif';
@@ -162,11 +170,16 @@ function traceBlob(
   ctx.closePath();
 }
 
-function paintBlob(ctx: CanvasRenderingContext2D, width: number, height: number) {
+function paintBlob(
+  ctx: CanvasRenderingContext2D,
+  width: number,
+  height: number,
+  frame?: { cy: number; ry: number }
+) {
   const cx = width * BLOB_CX;
-  const cy = height * BLOB_CY;
+  const cy = frame?.cy ?? height * BLOB_CY;
   const rx = width * BLOB_RX;
-  const ry = height * BLOB_RY;
+  const ry = frame?.ry ?? height * BLOB_RY;
   ctx.fillStyle = IMAGE_TEMPLATE32_SHADOW;
   traceBlob(ctx, cx + width * BLOB_SHADOW_X, cy + height * BLOB_SHADOW_Y, rx, ry);
   ctx.fill();
@@ -304,19 +317,21 @@ function paintQuestion(
   width: number,
   height: number,
   text: string,
-  fontFamily: string
-) {
+  fontFamily: string,
+  bounds?: { cy: number; top: number; bottom: number }
+): number {
   const { question, options } = splitQuestion(text);
-  if (!question.trim() && !options.trim()) return;
+  if (!question.trim() && !options.trim()) return 0;
   const cx = width * BLOB_CX;
+  const cy = bounds?.cy ?? height * BLOB_CY;
   const maxWidth = width * QUESTION_WIDTH;
   const parsed = options.trim() ? parseOptions(options) : [];
   let questionSize = width * QUESTION_SIZE;
   let optionSize = width * OPTION_SIZE;
   const minQuestion = width * 0.032;
   const minOption = width * 0.022;
-  const topLimit = height * (BLOB_CY - BLOB_RY * 0.72);
-  const bottomLimit = height * (BLOB_CY + BLOB_RY * 0.72);
+  const topLimit = bounds?.top ?? height * (BLOB_CY - BLOB_RY * 0.72);
+  const bottomLimit = bounds?.bottom ?? height * (BLOB_CY + BLOB_RY * 0.72);
 
   const layout = () => {
     ctx.font = `900 ${questionSize}px ${fontFamily}`;
@@ -357,7 +372,8 @@ function paintQuestion(
   }
 
   const total = laid.questionBlock + laid.gap + laid.optionBlock;
-  let y = height * BLOB_CY - total / 2;
+  let y = cy - total / 2;
+  if (y < topLimit) y = topLimit;
   ctx.fillStyle = IMAGE_TEMPLATE32_INK;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
@@ -367,7 +383,7 @@ function paintQuestion(
     ctx.fillText(line, cx, y + index * laid.questionPitch);
   });
   setLetterSpacing(ctx, '0px');
-  if (!laid.optionLines.length) return;
+  if (!laid.optionLines.length) return y + laid.questionBlock;
 
   y += laid.questionBlock + laid.gap;
   ctx.font = `500 ${optionSize}px ${fontFamily}`;
@@ -391,6 +407,7 @@ function paintQuestion(
       y += laid.optionPitch;
     }
   });
+  return y - laid.optionPitch + optionSize;
 }
 
 export function paintTemplate32Slide(
@@ -420,11 +437,23 @@ export function paintTemplate32Slide(
   paintStripes(ctx, width, height);
 
   if (isCta) {
+    const ceiling = imageTemplate2Q5PromoTextCeiling(width, height);
+    const top = height * 0.055;
+    const bottom = ceiling - height * 0.012;
+    const ry = Math.min(height * BLOB_RY, Math.max(height * 0.16, (bottom - top) / 2));
+    const cy = top + ry;
+    paintBlob(ctx, width, height, { cy, ry });
+    const textBottom = paintQuestion(ctx, width, height, options.text, fontFamily, {
+      cy,
+      top: cy - ry * 0.72,
+      bottom: Math.min(cy + ry * 0.72, ceiling),
+    });
     paintImageTemplate2Q5Promo(ctx, width, height, {
       promo: options.promo ?? null,
-      fontFamily: options.labelFontFamily ?? fontFamily,
+      fontFamily: CTA_LABEL_FONT,
       textColor: IMAGE_TEMPLATE32_INK,
-      fontWeight: 900,
+      textBottom,
+      fontWeight: 700,
     });
     return;
   }

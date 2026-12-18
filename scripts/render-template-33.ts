@@ -14,6 +14,7 @@ GlobalFonts.registerFromPath(
 );
 GlobalFonts.registerFromPath('public/fonts/gochi-hand/GochiHand-Regular.ttf', 'Gochi Hand');
 GlobalFonts.registerFromPath('public/fonts/patrick-hand/PatrickHand-400.ttf', 'Patrick Hand');
+GlobalFonts.registerFromPath('public/fonts/tiktok-sans/TikTokSans-700.ttf', 'TikTok Sans');
 
 function renderSlide(path, options) {
   const canvas = createCanvas(W, H);
@@ -54,8 +55,9 @@ async function main() {
     });
   });
   renderSlide(`${outDir}/cta.png`, {
-    text: '',
-    tabIndex: 6,
+    text: questions[2],
+    tabIndex: 5,
+    slideCount: 6,
     isCover: false,
     isCta: true,
     promo,

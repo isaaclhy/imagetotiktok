@@ -1542,10 +1542,10 @@ export function CopycatPanel({
     setTemplate24Look(rollTemplate24Look(questionCount));
   }, [templateId, selectedPostId, slideBodies]);
 
-  // Templates 25 and 29 keep every question, then add their own CTA slide.
-  // Templates 26, 27, and 28 follow template 2: the promo sits on the last question.
+  // Templates 25, 29, and 30 keep every question, then add their own CTA slide.
+  // Templates 26, 27, 28, 32, and 33 follow template 2: the promo sits on the last question.
   const ctaIsOwnSlide =
-    (templateId === 25 || templateId === 29 || templateId === 30 || templateId === 32 || templateId === 33) &&
+    (templateId === 25 || templateId === 29 || templateId === 30) &&
     displayBodies.length > 0;
   const tabCount = displayBodies.length + (ctaIsOwnSlide ? 1 : 0);
   const ctaTabIndex =

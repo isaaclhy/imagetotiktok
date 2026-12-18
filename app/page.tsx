@@ -2629,7 +2629,9 @@ export default function Home() {
     !isRedRoundedImageTemplate &&
     !isFlatDarkImageTemplate &&
     !isPenguinImageTemplate &&
-    !isDottedGridImageTemplate;
+    !isDottedGridImageTemplate &&
+    !isWavyBlobImageTemplate &&
+    !isPinkHighlightImageTemplate;
   const imageTemplateCtaTabIndex = hasImageTemplateCtaTab
     ? imageTemplateQuestionCount + 1
     : -1;
@@ -5230,7 +5232,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
       setImageTabPastelBgs([]);
       setImageTabTypeLabel('Funny Questions');
       setImageTabSources(Array.from({ length: IMAGE_TEMPLATE32_SLIDE_COUNT }, () => ''));
-      setImageTabTexts([title, ...questions, '']);
+      setImageTabTexts([title, ...questions]);
       return;
     }
 
@@ -5245,7 +5247,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
       setImageTabPastelBgs([]);
       setImageTabTypeLabel('Funny Questions');
       setImageTabSources(Array.from({ length: IMAGE_TEMPLATE33_SLIDE_COUNT }, () => ''));
-      setImageTabTexts([title, ...questions, '']);
+      setImageTabTexts([title, ...questions]);
       return;
     }
 
@@ -6152,7 +6154,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
       return { entries, isKawaiiTemplate: false };
     }
     if (exportTemplateId === 32) {
-      const names = ['cover', 'q1', 'q2', 'q3', 'q4', 'q5', 'cta'] as const;
+      const names = ['cover', 'q1', 'q2', 'q3', 'q4', 'q5'] as const;
       const frameWidth = 1080;
       const frameHeight = 1440;
       const loadImage = (src: string, label: string) =>
@@ -6192,7 +6194,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
       return { entries, isKawaiiTemplate: false };
     }
     if (exportTemplateId === 33) {
-      const names = ['cover', 'q1', 'q2', 'q3', 'q4', 'q5', 'cta'] as const;
+      const names = ['cover', 'q1', 'q2', 'q3', 'q4', 'q5'] as const;
       const frameWidth = 1080;
       const frameHeight = 1440;
       const loadImage = (src: string, label: string) =>
@@ -6219,7 +6221,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
           isCta: i === IMAGE_TEMPLATE33_CTA_TAB,
           promo: i === IMAGE_TEMPLATE33_CTA_TAB ? promo : null,
           fontFamily: IMAGE_TEMPLATE33_FONT_STACK,
-          labelFontFamily: IMAGE_TEMPLATE33_FONT_STACK,
+          labelFontFamily: '"TikTok Sans", system-ui, sans-serif',
         });
         const blob = await new Promise<Blob>((resolve, reject) => {
           canvas.toBlob((next) => {
@@ -8660,7 +8662,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
                               tabIndex={selectedImageBrowserTab}
                               slideCount={imageTemplateTabCount}
                               isCover={selectedImageBrowserTab === 0}
-                              isCta={selectedImageBrowserTab === imageTemplateCtaTabIndex}
+                              isCta={selectedImageBrowserTab === IMAGE_TEMPLATE32_CTA_TAB}
                             />
                           ) : isPinkHighlightImageTemplate ? (
                             <PinkHighlightPreview
@@ -8668,7 +8670,7 @@ const imageFrameTitleLine1 = 'Questions to ask your';
                               tabIndex={selectedImageBrowserTab}
                               slideCount={imageTemplateTabCount}
                               isCover={selectedImageBrowserTab === 0}
-                              isCta={selectedImageBrowserTab === imageTemplateCtaTabIndex}
+                              isCta={selectedImageBrowserTab === IMAGE_TEMPLATE33_CTA_TAB}
                             />
                           ) : isPastelDashesImageTemplate ? (
                             <PastelDashesPreview

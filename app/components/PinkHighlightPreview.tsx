@@ -72,7 +72,7 @@ export function PinkHighlightPreview({
         isCta: cta,
         promo,
         fontFamily: IMAGE_TEMPLATE33_FONT_STACK,
-        labelFontFamily: IMAGE_TEMPLATE33_FONT_STACK,
+        labelFontFamily: '"TikTok Sans", system-ui, sans-serif',
       });
     };
 
