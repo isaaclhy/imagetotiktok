@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 102,
+  "postCount": 104,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3554,6 +3554,99 @@
             "Find it adorable",
             "Get secretly jealous",
             "Try too hard to win them over"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7721162710305590580",
+      "views": 50600,
+      "likes": 1774,
+      "coverText": "Give him a kiss if he gets 5/5",
+      "slideText": [
+        {
+          "text": "Which compliment do I enjoy hearing most?",
+          "options": [
+            "\"You're beautiful\"",
+            "\"I'm proud of you.\"",
+            "\"You make me happy.\"",
+            "\"I'm lucky to have you.\""
+          ]
+        },
+        {
+          "text": "What do I usually do when I miss you?",
+          "options": [
+            "Send a message",
+            "Call you",
+            "Look at our photos",
+            "Wait for you to message first"
+          ]
+        },
+        {
+          "text": "What's the first thing I usually notice about you?",
+          "options": [
+            "Your smile",
+            "Your eyes",
+            "Your outfit",
+            "Your voice"
+          ]
+        },
+        {
+          "text": "What is my favorite type of kiss?",
+          "options": [
+            "Forehead kiss",
+            "Cheek kiss",
+            "Quick lip kiss",
+            "Long, slow kiss"
+          ]
+        },
+        {
+          "text": "What makes me feel most loved?",
+          "options": [
+            "Sweet words",
+            "Quality time",
+            "Thoughtful actions",
+            "Physical affection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7720721014757412117",
+      "views": 53000,
+      "likes": 1884,
+      "coverText": "Relationship Reset",
+      "slideText": [
+        {
+          "text": "What do we need more of?",
+          "options": [
+            "Date nights",
+            "New adventures",
+            "Deep talks"
+          ]
+        },
+        {
+          "text": "What's been missing lately?",
+          "options": [
+            "Flirting",
+            "Spontaneity",
+            "Quality time"
+          ]
+        },
+        {
+          "text": "What's become too normal?",
+          "options": [
+            "Acting like housemates",
+            "Being on our phones",
+            "Doing everything on autopilot"
+          ]
+        },
+        {
+          "text": "What should we do this month?",
+          "options": [
+            "Take a weekend away",
+            "Try something new",
+            "Have a phone-free night"
           ]
         }
       ]
