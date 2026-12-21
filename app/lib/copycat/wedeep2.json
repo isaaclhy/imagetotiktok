@@ -2,7 +2,7 @@
   "handle": "wedeep2",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 21,
+  "postCount": 24,
   "creditsUsed": 7,
   "creditsRemaining": 966,
   "posts": [
@@ -480,6 +480,75 @@
         },
         {
           "text": "What’s the best way for me to support you when you’re stressed?"
+        }
+      ]
+    },
+    {
+      "id": "7719196680238664983",
+      "views": 657900,
+      "likes": 12500,
+      "coverText": "5 funny questions to ask in your relationship",
+      "slideText": [
+        {
+          "text": "If you had to give me a new name, what would it be?"
+        },
+        {
+          "text": "If you could ban me from doing one thing, what would it be?"
+        },
+        {
+          "text": "What’s something I’m better at than anyone you’ve ever met?"
+        },
+        {
+          "text": "If I came with a warning label, what would it say?"
+        },
+        {
+          "text": "What’s something I think I’m good at but I’m actually terrible at?"
+        }
+      ]
+    },
+    {
+      "id": "7719197673483422998",
+      "views": 170000,
+      "likes": 9467,
+      "coverText": "5 uncomfortable questions every boyfriend should be able to answer",
+      "slideText": [
+        {
+          "text": "If your mom told you to break up with me tomorrow, would you listen to her or fight for us?"
+        },
+        {
+          "text": "If a girl who was 100% your “physical type” hit on you, would you stay loyal?"
+        },
+        {
+          "text": "Be honest: what is the most exhausting part of being in a relationship with me?"
+        },
+        {
+          "text": "Are you with me because you truly love me, or just because you’re scared of starting over?"
+        },
+        {
+          "text": "Who is the one person from your past that took you the longest to get over?"
+        }
+      ]
+    },
+    {
+      "id": "7719199848553073942",
+      "views": 173400,
+      "likes": 7573,
+      "coverText": "Ragebait your boyfriend with these dumb questions",
+      "slideText": [
+        {
+          "text": "Do you love me because I’m pretty or think I’m pretty because you love me?"
+        },
+        {
+          "text": "If I had an identical twin would you have picked her?"
+        },
+        {
+          "text": "Would you rather have never met me or lose me tomorrow?"
+        },
+        {
+          "text": "If we broke up who’s winning the breakup?"
+        },
+        {
+          "text": "Rate me out of 10. Is there a correct answer?"
         }
       ]
     }

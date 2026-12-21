@@ -2,7 +2,7 @@
   "handle": "sandrawritesthis",
   "platform": "tiktok",
   "minViews": 300000,
-  "postCount": 48,
+  "postCount": 49,
   "creditsUsed": 9,
   "creditsRemaining": 983,
   "posts": [
@@ -1305,6 +1305,49 @@
             "She's my favorite headache.",
             "It's a full-time job, but I'd never quit.",
             "I love her, but I have to watch what I say."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7719659299370241310",
+      "views": 565400,
+      "likes": 15300,
+      "coverText": "Forgive him or leave him? Your boyfriend does this. You have to pick.",
+      "slideText": [
+        {
+          "text": "He leaned in to kiss another girl, then pulled away before their lips touched. He told you that same night.",
+          "options": [
+            "A. Forgive him",
+            "B. Leave him"
+          ]
+        },
+        {
+          "text": "He secretly met up with his ex “for closure.” He told you afterward and says nothing happened.",
+          "options": [
+            "A. Forgive him",
+            "B. Leave him"
+          ]
+        },
+        {
+          "text": "He spent $800 on a hobby and told you it was $200 because he knew you’d be mad. It was his own money.",
+          "options": [
+            "A. Forgive him",
+            "B. Leave him"
+          ]
+        },
+        {
+          "text": "He told his best friend something you’d asked him to keep private. He says he needed advice about your relationship.",
+          "options": [
+            "A. Forgive him",
+            "B. Leave him"
+          ]
+        },
+        {
+          "text": "He deleted his messages with another girl. He swears they weren’t flirty—he just knew you’d get jealous.",
+          "options": [
+            "A. Forgive him",
+            "B. Leave him"
           ]
         }
       ]
