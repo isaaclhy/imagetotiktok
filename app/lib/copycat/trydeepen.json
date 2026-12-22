@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 104,
+  "postCount": 106,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3648,6 +3648,64 @@
             "Try something new",
             "Have a phone-free night"
           ]
+        }
+      ]
+    },
+    {
+      "id": "7721875407997324564",
+      "views": 64600,
+      "likes": 1607,
+      "coverText": "3 funny questions only your boyfriend would know the answers",
+      "slideText": [
+        {
+          "text": "If I got arrested, what would you assume I did?",
+          "options": [
+            "Fought someone",
+            "Stole something stupid",
+            "Trespassed somewhere",
+            "Talked my way into trouble"
+          ]
+        },
+        {
+          "text": "What's one thing I could beat you at without even trying?",
+          "options": [
+            "Winning an argument",
+            "Spending money",
+            "Staying up late",
+            "Being dramatic"
+          ]
+        },
+        {
+          "text": "If you had to describe dating me to someone in three words, what would you say?",
+          "options": [
+            "Never a dull moment",
+            "Cute but chaotic",
+            "High maintenance, worth it",
+            "My favorite headache"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7721539076964273414",
+      "views": 62100,
+      "likes": 2398,
+      "coverText": "Your man has some explaining to do 🤨",
+      "slideText": [
+        {
+          "text": "If your friends asked what it's like dating me, what would you tell them?"
+        },
+        {
+          "text": "What's something about me that took you a while to get used to?"
+        },
+        {
+          "text": "When do I become the most dramatic version of myself?"
+        },
+        {
+          "text": "What's one thing I do that you secretly find hilarious?"
+        },
+        {
+          "text": "If you could give me one completely unserious award, what would I win?"
         }
       ]
     }
