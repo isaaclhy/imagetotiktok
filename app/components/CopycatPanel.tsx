@@ -1768,6 +1768,10 @@ export function CopycatPanel({
 
   const handleDownload = useCallback(async () => {
     if (isDownloading) return;
+    // Keep an existing caption; otherwise fill the same Caption field.
+    if (!caption.trim() && !isGeneratingCaption) {
+      void handleGenerateCaption();
+    }
     const pending = photoFilesRef.current;
     if (pending && canSharePhotoFiles(pending)) {
       try {
@@ -1874,6 +1878,9 @@ export function CopycatPanel({
     selectedPost,
     displayBodies,
     isDownloading,
+    caption,
+    isGeneratingCaption,
+    handleGenerateCaption,
     ctaTabIndex,
     ctaIsOwnSlide,
     questionSlides,
