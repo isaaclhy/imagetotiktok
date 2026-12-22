@@ -201,6 +201,7 @@ import {
 import { PastelDashesPreview } from '@/app/components/PastelDashesPreview';
 import { WavyBlobPreview } from '@/app/components/WavyBlobPreview';
 import { PinkHighlightPreview } from '@/app/components/PinkHighlightPreview';
+import { PinkHeartPreview } from '@/app/components/PinkHeartPreview';
 import { GrainCardPreview } from '@/app/components/GrainCardPreview';
 import { pickTemplate31Color } from '@/app/lib/image-template-31-cards';
 import {
@@ -222,7 +223,7 @@ const COPYCAT_COVER_HEARTS = '♥ ♥ ♥';
 const COPYCAT_TEXT_ONLY_COVER_TOP = 0.38;
 const COPYCAT_TEXT_ONLY_COVER_SIZE_T2 = 0.074;
 
-export type CopycatTemplateId = 1 | 2 | 6 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33;
+export type CopycatTemplateId = 1 | 2 | 6 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34;
 
 function CopycatAppMarkFooter({
   isCover,
@@ -523,7 +524,8 @@ function CopycatSlidePreview({
     templateId !== 29 &&
     templateId !== 31 &&
     templateId !== 32 &&
-    templateId !== 33;
+    templateId !== 33 &&
+    templateId !== 34;
   const alignLeft = Boolean(leftAlign && !isCover) || templateId === 2;
   const pastelBg =
     IMAGE_TEMPLATE2_PASTEL_COLORS[tabIndex % IMAGE_TEMPLATE2_PASTEL_COLORS.length]!;
@@ -557,6 +559,20 @@ function CopycatSlidePreview({
     return (
       <div className="@container relative w-full max-w-[20.5rem] mx-auto overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-700 aspect-3/4 bg-[#FCB3D9]">
         <PinkHighlightPreview
+          text={text}
+          tabIndex={tabIndex}
+          slideCount={slideCount}
+          isCover={isCover}
+          isCta={isCtaSlide}
+        />
+      </div>
+    );
+  }
+
+  if (templateId === 34) {
+    return (
+      <div className="@container relative w-full max-w-[20.5rem] mx-auto overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-700 aspect-3/4 bg-[#F6D5D4]">
+        <PinkHeartPreview
           text={text}
           tabIndex={tabIndex}
           slideCount={slideCount}
@@ -1546,7 +1562,7 @@ export function CopycatPanel({
   }, [templateId, selectedPostId, slideBodies]);
 
   // Templates 25, 29, and 30 keep every question, then add their own CTA slide.
-  // Templates 26, 27, 28, 32, and 33 follow template 2: the promo sits on the last question.
+  // Templates 26, 27, 28, 32, 33, and 34 follow template 2: the promo sits on the last question.
   const ctaIsOwnSlide =
     (templateId === 25 || templateId === 29 || templateId === 30) &&
     displayBodies.length > 0;

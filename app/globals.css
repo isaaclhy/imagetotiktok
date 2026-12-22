@@ -182,6 +182,14 @@ body {
   src: url("/fonts/delicious-handrawn/DeliciousHandrawn-Regular.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "Source Serif Pro";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/source-serif-pro/SourceSerifPro-Bold.ttf") format("truetype");
+}
+
 /* Video template overlay: real TikTok Sans file (900) — keep effects subtle so the face stays recognizable. */
 .video-overlay-caption {
   font-family: "TikTok Sans", ui-sans-serif, system-ui, sans-serif;
