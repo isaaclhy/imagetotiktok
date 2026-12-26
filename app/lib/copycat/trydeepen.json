@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 106,
+  "postCount": 108,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3706,6 +3706,52 @@
         },
         {
           "text": "If you could give me one completely unserious award, what would I win?"
+        }
+      ]
+    },
+    {
+      "id": "7723245083809549589",
+      "views": 93500,
+      "likes": 4083,
+      "coverText": "Things you should ask your boyfriend before the year ends 🥹",
+      "slideText": [
+        {
+          "text": "What's one thing you're proud of us for getting through this year?"
+        },
+        {
+          "text": "What's something you want us to experience together next year?"
+        },
+        {
+          "text": "Is there anything you wish we'd made more time for?"
+        },
+        {
+          "text": "What's one thing I did this year that meant more to you than I realized?"
+        },
+        {
+          "text": "What do you hope feels different about our relationship a year from now?"
+        }
+      ]
+    },
+    {
+      "id": "7722247759461469492",
+      "views": 55900,
+      "likes": 1754,
+      "coverText": "5 shamelessly needy questions to ask your boyfriend",
+      "slideText": [
+        {
+          "text": "Which of your \"tough guy\" rules did you break when you met me?"
+        },
+        {
+          "text": "What's something you used to hate but love now because of me?"
+        },
+        {
+          "text": "What's a weakness of yours that I've accidentally figured out?"
+        },
+        {
+          "text": "What would your friends say I changed about you?"
+        },
+        {
+          "text": "What's your first thought when you wake up to my texts?"
         }
       ]
     }
