@@ -2,7 +2,7 @@
   "handle": "trydeepen",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 108,
+  "postCount": 109,
   "creditsUsed": 3,
   "creditsRemaining": 95,
   "posts": [
@@ -3752,6 +3752,29 @@
         },
         {
           "text": "What's your first thought when you wake up to my texts?"
+        }
+      ]
+    },
+    {
+      "id": "7722946947782315284",
+      "views": 57400,
+      "likes": 2890,
+      "coverText": "5 intimate questions for your boyfriend",
+      "slideText": [
+        {
+          "text": "What was your biggest fear about us at the start?"
+        },
+        {
+          "text": "What's one moment you saw a side of me you weren't expecting?"
+        },
+        {
+          "text": "What's the biggest difference between how I looked when we first met and how I look now?"
+        },
+        {
+          "text": "If you had to describe my laugh to someone who'd never heard it, what would you say?"
+        },
+        {
+          "text": "If someone asked you \"why her?\", what's your answer? No jokes."
         }
       ]
     }
