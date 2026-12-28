@@ -2,7 +2,7 @@
   "handle": "sandrawritesthis",
   "platform": "tiktok",
   "minViews": 300000,
-  "postCount": 49,
+  "postCount": 50,
   "creditsUsed": 9,
   "creditsRemaining": 983,
   "posts": [
@@ -1348,6 +1348,54 @@
           "options": [
             "A. Forgive him",
             "B. Leave him"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7723006527870700813",
+      "views": 361500,
+      "likes": 18100,
+      "coverText": "Let’s argue about a baby we don’t even have 👀",
+      "slideText": [
+        {
+          "text": "Our baby gets one parent’s looks and the other’s personality. Which combo are you picking?",
+          "options": [
+            "My looks, your personality",
+            "Your looks, my personality"
+          ]
+        },
+        {
+          "text": "If we could only have one child, would you rather have a boy or a girl? (“As long as it’s healthy” doesn’t count.)",
+          "options": [
+            "A boy",
+            "A girl"
+          ]
+        },
+        {
+          "text": "You catch me secretly teaching our baby to say “Mama” before “Dada.” What do you do?",
+          "options": [
+            "Let you have your moment",
+            "Start secretly teaching the baby “Dada”",
+            "Joke’s on you. I started last week."
+          ]
+        },
+        {
+          "text": "We can’t agree on a major parenting decision. Who gets the final say?",
+          "options": [
+            "Mom",
+            "Dad",
+            "Whoever does more of the actual parenting",
+            "Whoever makes more money"
+          ]
+        },
+        {
+          "text": "We have different last names. Whose does our baby get?",
+          "options": [
+            "Dad’s. It’s tradition.",
+            "Mom’s. She carried the baby for nine months.",
+            "Both. Hyphenate them.",
+            "Dad’s if we’re married, Mom’s if we’re not."
           ]
         }
       ]
