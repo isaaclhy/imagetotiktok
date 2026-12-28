@@ -2,7 +2,7 @@
   "handle": "wedeep2",
   "platform": "tiktok",
   "minViews": 100000,
-  "postCount": 24,
+  "postCount": 27,
   "creditsUsed": 7,
   "creditsRemaining": 966,
   "posts": [
@@ -549,6 +549,75 @@
         },
         {
           "text": "Rate me out of 10. Is there a correct answer?"
+        }
+      ]
+    },
+    {
+      "id": "7722200585025359126",
+      "views": 229200,
+      "likes": 8899,
+      "coverText": "ragebait your boyfriend with these questions",
+      "slideText": [
+        {
+          "text": "If your ex texted \"I miss you\" right now what's the first thing you'd do?"
+        },
+        {
+          "text": "If I deleted one girl from your phone who are you hoping it isn't?"
+        },
+        {
+          "text": "If we broke up tomorrow how long before you'd delete our photos?"
+        },
+        {
+          "text": "Would you still have asked me out if I was 6 inches taller than you?"
+        },
+        {
+          "text": "If you could only keep my face or my personality which one goes?"
+        }
+      ]
+    },
+    {
+      "id": "7722200923896024322",
+      "views": 230400,
+      "likes": 8169,
+      "coverText": "5 psychotic questions for couples (mental asylum edition)",
+      "slideText": [
+        {
+          "text": "If you found I have a second secret phone with no contacts, apps, messages, and just 800 pictures of you sleeping, what's the first question you're asking me?"
+        },
+        {
+          "text": "If I put a framed photo of a baby in our hallway and told everyone it was you as a baby, would you play along?"
+        },
+        {
+          "text": "If you found out I have a storage unit and the only thing inside is one chair facing the wall that I go and sit in every tuesday, would you still come with me next time?"
+        },
+        {
+          "text": "If I started referring to our first date as \"the canon event,\" do you ask me to stop?"
+        },
+        {
+          "text": "If you found a video of you on my phone but 10 years before we supposedly met, would you ask me any questions?"
+        }
+      ]
+    },
+    {
+      "id": "7722558008336600342",
+      "views": 566800,
+      "likes": 39200,
+      "coverText": "5 extra sweet questions to ask your girlfriend",
+      "slideText": [
+        {
+          "text": "What's something we did once that you secretly wish we'd do more often?"
+        },
+        {
+          "text": "How do you know when I've missed you?"
+        },
+        {
+          "text": "What's your favorite way I show you I care, even on ordinary days?"
+        },
+        {
+          "text": "When you've had a long day, what's the sweetest thing I could do for you?"
+        },
+        {
+          "text": "When was the first time you knew you wanted to kiss me?"
         }
       ]
     }

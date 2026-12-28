@@ -2,7 +2,7 @@
   "handle": "wedeepone",
   "platform": "tiktok",
   "minViews": 50000,
-  "postCount": 45,
+  "postCount": 48,
   "creditsUsed": 0,
   "creditsRemaining": 0,
   "posts": [
@@ -1019,6 +1019,60 @@
         },
         {
           "text": "What’s something irresistibly attractive about me that I don’t realize?"
+        }
+      ]
+    },
+    {
+      "id": "7720590872827596055",
+      "views": 1000000,
+      "likes": 47600,
+      "coverText": "5 silly questions to ask in your relationship",
+      "slideText": [
+        {
+          "text": "What's something I'm better at than anyone you've ever met?"
+        }
+      ]
+    },
+    {
+      "id": "7720591186716658966",
+      "views": 295100,
+      "likes": 18100,
+      "coverText": "5 awkward but healthy questions to ask him",
+      "slideText": [
+        {
+          "text": "What's something I do that lowkey worries you about me?"
+        },
+        {
+          "text": "What's one thing you've never told me because you thought it might hurt my feelings?"
+        },
+        {
+          "text": "Is there something you wish I did more of?"
+        },
+        {
+          "text": "What's a question you've wanted to ask me but kept holding back?"
+        },
+        {
+          "text": "What's something you're afraid to lose about us?"
+        }
+      ]
+    },
+    {
+      "id": "7720591816050969878",
+      "views": 304700,
+      "likes": 11700,
+      "coverText": "5 questions that only your man can answer",
+      "slideText": [
+        {
+          "text": "If you could keep one piece of my clothing forever, which one would you choose?"
+        },
+        {
+          "text": "What are three things I say all the time?"
+        },
+        {
+          "text": "What's a tiny thing I do that you find way more attractive than I realize?"
+        },
+        {
+          "text": "If someone asked why you chose me, what would you say that no one else could copy?"
         }
       ]
     }
