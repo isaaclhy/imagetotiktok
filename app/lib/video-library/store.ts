@@ -8,11 +8,14 @@ import type { SpillQuizTemplateId, SpillQuizTemplateKey } from '@/app/lib/spill-
 
 export const VIDEO_LIBRARY_DB = 'bleamies';
 export const VIDEO_LIBRARY_COLLECTION = 'dailyVideos';
+export const BLOB_HOBBY_STORAGE_BYTES = 1024 * 1024 * 1024;
+
+export type VideoVariant = 'music' | 'no-music';
 
 export type VideoLibraryDoc = {
   _id: ObjectId;
-  templateId: SpillQuizTemplateId;
-  templateKey: SpillQuizTemplateKey;
+  templateId: SpillQuizTemplateId | 0;
+  templateKey: SpillQuizTemplateKey | string;
   title: string;
   filename: string;
   blobUrl: string;
@@ -29,17 +32,35 @@ export type VideoLibraryDoc = {
   /** Earlier Blob object, kept so a photo update can be reversed. */
   previousBlobUrl?: string;
   previousFilename?: string;
+  series?: string;
+  caption?: string;
+  hashtags?: string;
+  variant?: VideoVariant;
+  assignedPhone?: string | null;
+  claimedBy?: string | null;
+  claimedAt?: Date | null;
+  postedAt?: Date | null;
+  postedBy?: string | null;
+  sizeBytes?: number;
 };
 
 export type VideoLibraryItem = {
   id: string;
-  templateId: SpillQuizTemplateId;
-  templateKey: SpillQuizTemplateKey;
+  templateId: number;
+  templateKey: string;
   title: string;
   filename: string;
   day: string;
   lines: string[];
   createdAt: string;
+  series: string;
+  caption: string;
+  hashtags: string;
+  variant: VideoVariant | null;
+  assignedPhone: string | null;
+  claimedBy: string | null;
+  postedAt: string | null;
+  postedBy: string | null;
 };
 
 async function collection() {
@@ -48,6 +69,15 @@ async function collection() {
   const { default: clientPromise } = await import('@/lib/mongodb');
   const client = await clientPromise;
   return client.db(VIDEO_LIBRARY_DB).collection<VideoLibraryDoc>(VIDEO_LIBRARY_COLLECTION);
+}
+
+function unpostedFilter() {
+  return {
+    $and: [
+      { $or: [{ postedAt: { $exists: false } }, { postedAt: null }] },
+      { $or: [{ status: { $exists: false } }, { status: { $ne: 'posted' } }] },
+    ],
+  };
 }
 
 function toItem(doc: VideoLibraryDoc): VideoLibraryItem {
@@ -60,6 +90,14 @@ function toItem(doc: VideoLibraryDoc): VideoLibraryItem {
     day: doc.day,
     lines: doc.lines,
     createdAt: doc.createdAt.toISOString(),
+    series: doc.series || doc.templateKey,
+    caption: doc.caption ?? '',
+    hashtags: doc.hashtags ?? '',
+    variant: doc.variant ?? null,
+    assignedPhone: doc.assignedPhone ?? null,
+    claimedBy: doc.claimedBy ?? null,
+    postedAt: doc.postedAt ? doc.postedAt.toISOString() : null,
+    postedBy: doc.postedBy ?? null,
   };
 }
 
@@ -73,8 +111,176 @@ export async function findDailyVideoForDay(
 
 export async function listVideoLibrary(): Promise<VideoLibraryItem[]> {
   const docs = await collection();
-  const rows = await docs.find({}).sort({ createdAt: -1 }).limit(1000).toArray();
+  const rows = await docs.find(unpostedFilter()).sort({ createdAt: -1 }).limit(1000).toArray();
   return rows.map((row) => toItem(row));
+}
+
+export async function listPostedVideos(limit = 50): Promise<VideoLibraryItem[]> {
+  const docs = await collection();
+  const rows = await docs
+    .find({ postedAt: { $exists: true, $ne: null } })
+    .sort({ postedAt: -1 })
+    .limit(limit)
+    .toArray();
+  return rows.map((row) => toItem(row));
+}
+
+export async function claimPhoneQueue(phone: string): Promise<VideoLibraryItem[]> {
+  const docs = await collection();
+  const owned = await docs
+    .find({
+      ...unpostedFilter(),
+      $or: [{ assignedPhone: phone }, { claimedBy: phone }],
+    })
+    .sort({ createdAt: 1 })
+    .toArray();
+
+  if (owned.length === 0) {
+    await docs.findOneAndUpdate(
+      {
+        $and: [
+          ...unpostedFilter().$and,
+          { $or: [{ assignedPhone: { $exists: false } }, { assignedPhone: null }, { assignedPhone: '' }] },
+          { $or: [{ claimedBy: { $exists: false } }, { claimedBy: null }, { claimedBy: '' }] },
+        ],
+      },
+      { $set: { claimedBy: phone, claimedAt: new Date() } },
+      { sort: { createdAt: 1 }, returnDocument: 'after' }
+    );
+  }
+
+  const rows = await docs
+    .find({
+      ...unpostedFilter(),
+      $or: [{ assignedPhone: phone }, { claimedBy: phone }],
+    })
+    .sort({ createdAt: 1 })
+    .toArray();
+  return rows.map((row) => toItem(row));
+}
+
+export async function reassignVideo(id: string, phone: string | null): Promise<VideoLibraryItem | null> {
+  const doc = await getVideoLibraryDoc(id);
+  if (!doc || doc.postedAt) return null;
+  const docs = await collection();
+  await docs.updateOne(
+    { _id: doc._id },
+    {
+      $set: {
+        assignedPhone: phone,
+        claimedBy: phone,
+        claimedAt: phone ? new Date() : null,
+      },
+    }
+  );
+  const updated = await getVideoLibraryDoc(id);
+  return updated ? toItem(updated) : null;
+}
+
+export async function markVideoPosted(
+  id: string,
+  phone: string
+): Promise<VideoLibraryItem | null> {
+  const doc = await getVideoLibraryDoc(id);
+  if (!doc) return null;
+  if (doc.postedAt) return toItem(doc);
+
+  const token = process.env.BLOB_READ_WRITE_TOKEN?.trim();
+  if (token && doc.blobUrl) {
+    try {
+      await del(doc.blobUrl, { token });
+    } catch (error) {
+      if (!(error instanceof BlobNotFoundError)) throw error;
+    }
+  }
+  if (token && doc.previousBlobUrl) {
+    try {
+      await del(doc.previousBlobUrl, { token });
+    } catch (error) {
+      if (!(error instanceof BlobNotFoundError)) throw error;
+    }
+  }
+
+  const docs = await collection();
+  const postedAt = new Date();
+  await docs.updateOne(
+    { _id: doc._id },
+    {
+      $set: {
+        postedAt,
+        postedBy: phone,
+        blobUrl: '',
+        blobPathname: '',
+        previousBlobUrl: '',
+      },
+    }
+  );
+  const updated = await getVideoLibraryDoc(id);
+  return updated ? toItem(updated) : null;
+}
+
+export async function saveUploadedVideo(options: {
+  series: string;
+  title: string;
+  filename: string;
+  caption?: string;
+  hashtags?: string;
+  variant: VideoVariant;
+  assignedPhone?: string | null;
+  blobUrl: string;
+  blobPathname: string;
+  sizeBytes?: number;
+}): Promise<VideoLibraryItem> {
+  const docs = await collection();
+  const existing = await docs.findOne({ blobPathname: options.blobPathname });
+  if (existing) return toItem(existing);
+
+  const _id = new ObjectId();
+  const createdAt = new Date();
+  const doc: VideoLibraryDoc = {
+    _id,
+    templateId: 0,
+    templateKey: options.series,
+    title: options.title,
+    filename: options.filename,
+    blobUrl: options.blobUrl,
+    blobPathname: options.blobPathname,
+    day: createdAt.toISOString().slice(0, 10),
+    lines: [],
+    createdAt,
+    series: options.series,
+    caption: options.caption ?? '',
+    hashtags: options.hashtags ?? '',
+    variant: options.variant,
+    assignedPhone: options.assignedPhone ?? null,
+    claimedBy: options.assignedPhone ?? null,
+    claimedAt: options.assignedPhone ? createdAt : null,
+    sizeBytes: options.sizeBytes,
+  };
+  await docs.insertOne(doc);
+  return toItem(doc);
+}
+
+export async function blobStorageUsage(): Promise<{
+  bytes: number;
+  blobCount: number;
+  limitBytes: number;
+}> {
+  const token = process.env.BLOB_READ_WRITE_TOKEN?.trim();
+  if (!token) throw new Error('Missing BLOB_READ_WRITE_TOKEN');
+  const { list } = await import('@vercel/blob');
+  let bytes = 0;
+  let blobCount = 0;
+  let cursor: string | undefined;
+  do {
+    const page = await list({ token, cursor, limit: 1000 });
+    for (const blob of page.blobs) {
+      bytes += blob.size;
+      blobCount += 1;
+    }
+    cursor = page.hasMore ? page.cursor : undefined;
+  } while (cursor);
+  return { bytes, blobCount, limitBytes: BLOB_HOBBY_STORAGE_BYTES };
 }
 
 export async function getVideoLibraryDoc(id: string): Promise<VideoLibraryDoc | null> {

@@ -43,6 +43,22 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
+      - name: Check library secrets
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: |
+          missing=0
+          if [ -z "$BLOB_READ_WRITE_TOKEN" ]; then
+            echo "Missing GitHub Actions secret BLOB_READ_WRITE_TOKEN. Add it under Settings → Secrets and variables → Actions. Copy the value from the Vercel project's BLOB_READ_WRITE_TOKEN."
+            missing=1
+          fi
+          if [ -z "$MONGODB_URI" ]; then
+            echo "Missing GitHub Actions secret MONGODB_URI. Add it under Settings → Secrets and variables → Actions. Copy the value from the Vercel project's MONGODB_URI."
+            missing=1
+          fi
+          exit $missing
+
       - name: Render the cartoon and save it
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
